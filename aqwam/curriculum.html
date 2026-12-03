@@ -166,11 +166,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 .bars b{display:block;font-family:"Marhey",sans-serif;font-size:17px;white-space:nowrap}
 @media(max-width:900px){.kpi6{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.bars{flex-direction:column}.bars div{flex:none !important}.kpi6{grid-template-columns:minmax(0,1fr)}}
+
+.cover .wrap{position:relative}
+.cover .brand{position:absolute;top:0;left:0;width:clamp(96px,12vw,150px);height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.cover h1,.cover .sub,.cover .meta{padding-left:clamp(110px,14vw,170px)}
+footer .brandf{width:64px;height:64px;flex:none}
+footer .wrap{align-items:center}
+@media(max-width:640px){.cover .brand{position:static;display:block;width:104px;margin:0 auto 14px}.cover h1,.cover .sub,.cover .meta{padding-left:0}}
+@media print{.cover .brand{filter:none}}
 </style>
 </head>
 <body>
 <header class="band cover">
  <div class="wrap">
+  <img class="brand" src="logo.webp" alt="صاحب القول" width="640" height="640">
   <span class="draft">مسودة 2</span>
   <h1>منهج الأبناء</h1>
   <p class="sub">رحلة الطفل مع القرآن · الموسم الأول</p>
@@ -517,6 +526,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
 </div></main>
 <footer class="band"><div class="wrap">
+ <img class="brandf" src="logo.webp" alt="صاحب القول" width="640" height="640">
  <span>منهج الأبناء · اللذة المعرفية · قناة صاحب القول</span>
  <span class="chan">youtube.com/@Sahebelkawl</span>
 </div></footer>

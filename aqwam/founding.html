@@ -102,11 +102,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 @media(max-width:820px){.cycle,.ages{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(2)::after{display:none}}
 @media(max-width:520px){.cycle,.ages{grid-template-columns:minmax(0,1fr)}.st::after{display:none}.sc{grid-template-columns:minmax(0,1fr)}.aya .q{font-size:20px}}
 @media(max-width:600px){table{font-size:14px}th,td{padding:6px 5px}}
+
+.cover .wrap{position:relative}
+.cover .brand{position:absolute;top:0;left:0;width:clamp(96px,12vw,150px);height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.cover h1,.cover .sub,.cover .meta{padding-left:clamp(110px,14vw,170px)}
+footer .brandf{width:64px;height:64px;flex:none}
+footer .wrap{align-items:center}
+@media(max-width:640px){.cover .brand{position:static;display:block;width:104px;margin:0 auto 14px}.cover h1,.cover .sub,.cover .meta{padding-left:0}}
+@media print{.cover .brand{filter:none}}
 </style>
 </head>
 <body>
 <header class="band cover">
  <div class="wrap">
+  <img class="brand" src="logo.webp" alt="صاحب القول" width="640" height="640">
   <h1>اللذة المعرفية</h1>
   <p class="sub">اكتشف العالم بعين القرآن</p>
   <p class="meta">برنامج معرفي وتربوي للأسرة · الوثيقة التأسيسية، الإصدار الأول</p>
@@ -372,6 +381,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
 </div></main>
 <footer class="band"><div class="wrap">
+ <img class="brandf" src="logo.webp" alt="صاحب القول" width="640" height="640">
  <span>اللذة المعرفية · اكتشف العالم بعين القرآن · قناة صاحب القول</span>
  <span class="chan">youtube.com/@Sahebelkawl</span>
 </div></footer>

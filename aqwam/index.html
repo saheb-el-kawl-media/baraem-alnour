@@ -3,45 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اللذة المعرفية</title>
+<title>اللذة المعرفية · الموسم الأول</title>
+<meta property="og:title" content="اللذة المعرفية · اكتشف العالم بعين القرآن">
+<meta property="og:description" content="برنامج معرفي وتربوي للأسرة: 12 وحدة أسبوعية للأطفال من 8 إلى 12 سنة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marhey:wght@500;700&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--sun:#FFC93C;--coral:#FF6B5B;--teal:#0F8B8D;--grape:#6C4AB6;--leaf:#4CAF6D;--cream:#FFF8EC;--ink:#2B2118}
+:root{--sun:#FFC93C;--coral:#FF6B5B;--teal:#0F8B8D;--grape:#6C4AB6;--leaf:#4CAF6D;--cream:#FFF8EC;--ink:#2B2118;--mut:#6b5d52}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.7 "Tajawal",sans-serif}
-h1,h2{font-family:"Marhey","Tajawal",sans-serif;margin:0;line-height:1.2}
-header{background:linear-gradient(180deg,#FFDE7A,var(--sun) 45%,#FFB13C);padding:48px max(5vw,16px) 40px;text-align:center;position:relative;overflow:hidden}
-header::before{content:"";position:absolute;top:-300px;left:50%;transform:translateX(-50%);width:900px;height:900px;border-radius:50%;background:repeating-conic-gradient(#FFE8A3 0deg 9deg,transparent 9deg 18deg);opacity:.55}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.7 "Tajawal",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Marhey","Tajawal",sans-serif;margin:0;line-height:1.25}
+a{color:inherit}
+header{background:linear-gradient(180deg,#FFDE7A,var(--sun) 45%,#FFB13C);padding:44px max(5vw,16px) 36px;text-align:center;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:960px;height:960px;border-radius:50%;background:repeating-conic-gradient(#FFE8A3 0deg 9deg,transparent 9deg 18deg);opacity:.55}
 header>*{position:relative}
 h1{font-size:clamp(40px,8vw,68px);text-shadow:3px 3px 0 #fff}
 .sub{display:inline-block;margin-top:10px;background:var(--teal);color:#fff;border-radius:99px;padding:6px 22px;font-family:"Marhey",sans-serif}
-.lead{max-width:60ch;margin:18px auto 0;font-weight:700}
-main{max-width:1040px;margin:0 auto;padding:32px max(5vw,16px) 48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
-a.c{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);background:#fff;border-radius:20px;padding:20px;border-top:8px solid var(--k);box-shadow:0 3px 0 rgba(0,0,0,.06);min-height:44px}
+.lead{max-width:62ch;margin:16px auto 0;font-weight:700}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.facts span{background:#fff;border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.sec{padding:36px 0 8px}
+.sec>h2{font-size:clamp(26px,4vw,34px);margin-bottom:6px}
+.sec>p{margin:0 0 18px;color:var(--mut)}
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.lv{background:#fff;border-radius:22px;padding:16px;border-top:10px solid var(--k);display:flex;flex-direction:column;gap:10px;box-shadow:0 3px 0 rgba(0,0,0,.05)}
+.lv h3{font-size:22px;color:var(--k)}
+.lv small{color:var(--mut);font-weight:700}
+.u{border-radius:16px;padding:12px 14px;background:#faf5ea;display:flex;flex-direction:column;gap:6px}
+.u .t{display:flex;gap:10px;align-items:flex-start}
+.u .n{flex:none;width:34px;height:34px;border-radius:50%;background:#e9dfcd;color:var(--mut);display:grid;place-items:center;font-family:"Marhey",sans-serif}
+.u b{font-weight:900;line-height:1.45}
+.u .c{font-size:14px;color:var(--mut)}
+.soon{align-self:flex-start;font-size:13px;font-weight:900;color:var(--mut);background:#efe6d6;border-radius:99px;padding:1px 10px}
+.u.open{background:var(--k);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12)}
+.u.open .n{background:#fff;color:var(--k)}
+.u.open .c{color:#fff;opacity:.9}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.btns a{text-decoration:none;background:#fff;color:var(--ink);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:900;min-height:36px;display:inline-flex;align-items:center}
+.btns a:hover,.btns a:focus-visible{outline:3px solid var(--sun);outline-offset:1px}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+a.c{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:#fff;border-radius:20px;padding:18px;border-top:8px solid var(--k);box-shadow:0 3px 0 rgba(0,0,0,.05);min-height:44px}
 a.c:hover,a.c:focus-visible{outline:3px solid var(--k);outline-offset:2px}
 a.c small{color:var(--k);font-weight:900}
-a.c h2{font-size:24px}
-a.c p{margin:0}
-.pdf{align-self:flex-start;background:var(--k);color:#fff;border-radius:99px;padding:2px 12px;font-size:14px;font-weight:700}
-footer{text-align:center;padding:24px 16px 40px}
+a.c h3{font-size:22px}
+a.c p{margin:0;color:var(--mut)}
+.kit{background:var(--teal);color:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.kit .ic{width:64px;height:64px;border-radius:18px;background:var(--sun);display:grid;place-items:center}
+.kit h3{font-size:24px;color:var(--sun)}
+.kit p{margin:4px 0 0}
+footer{text-align:center;padding:36px 16px 44px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .ad{direction:ltr;display:inline-block;background:#fff;color:var(--teal);border:3px solid var(--teal);border-radius:99px;padding:4px 18px;font-weight:900}
+.draft{display:inline-block;background:rgba(43,33,24,.6);color:#fff;border-radius:8px;padding:0 10px;font-size:14px;margin-bottom:10px}
+@media(max-width:980px){.levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.levels{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header>
+ <span class="draft">مسودة</span>
  <h1>اللذة المعرفية</h1>
  <span class="sub">اكتشف العالم بعين القرآن</span>
- <p class="lead">برنامج معرفي وتربوي للأسرة، يجعل القرآن كتاباً يكتشف به الطفل العالم، ويفهم الإنسان، ويزن الأفكار. الموسم الأول: من 8 إلى 12 سنة، 12 أسبوعاً.</p>
+ <p class="lead">برنامج معرفي وتربوي للأسرة، يجعل القرآن كتاباً يكتشف به الطفل العالم، ويفهم الإنسان، ويزن الأفكار.</p>
+ <div class="facts"><span>الموسم الأول</span><span>من 8 إلى 12 سنة</span><span>12 وحدة، وحدة كل أسبوع</span><span>جلسة أسرية من 30 إلى 40 دقيقة</span></div>
 </header>
-<main>
- <a class="c" href="unit1.html" style="--k:var(--coral)"><small>للأطفال · الوحدة 1</small><h2>لماذا نحتاج إلى القرآن؟</h2><p>كتاب الطفل المصور: قصة آدم وسلمى والخريطة الغامضة، مع الأنشطة وورقة العمل.</p></a>
- <a class="c" href="unit1.pdf" style="--k:var(--sun)"><small>للطباعة</small><h2>كتاب الوحدة 1 (PDF)</h2><p>نسخة A4 جاهزة للطباعة، 12 صفحة.</p><span class="pdf">PDF</span></a>
- <a class="c" href="curriculum.html" style="--k:var(--grape)"><small>للأولياء والمربين</small><h2>منهج الأبناء</h2><p>المستويات الأربعة والوحدات الاثنتا عشرة، مع دفتر الطفل.</p></a>
- <a class="c" href="parents-guide.html" style="--k:var(--teal)"><small>للأولياء</small><h2>دليل الأولياء</h2><p>كيف نبني في أبنائنا عقلية ترى العالم من خلال القرآن؟</p></a>
- <a class="c" href="founding.html" style="--k:var(--leaf)"><small>المرجع</small><h2>الوثيقة التأسيسية</h2><p>الرؤية والرسالة والمبادئ والنموذج التربوي للبرنامج.</p></a>
+
+<main class="wrap">
+<section class="sec">
+ <h2>رحلة الموسم الأول</h2>
+ <p>أربعة مستويات، في كل مستوى ثلاث وحدات. تُفتح وحدة جديدة كل أسبوع.</p>
+ <div class="levels">
+  <div class="lv" style="--k:var(--coral)"><small>المستوى 1 · الأسابيع 1 إلى 3</small><h3>أحب أن أكتشف</h3>
+   <div class="u open"><div class="t"><span class="n">1</span><div><b>لماذا نحتاج إلى القرآن؟</b><div class="c">الهداية · قصة آدم وسلمى والخريطة الغامضة</div></div></div>
+    <div class="btns"><a href="unit1.html">كتاب الطفل</a><a href="unit1.pdf">PDF للطباعة</a><a href="curriculum.html#w1">دليل الجلسة</a></div></div>
+   <div class="u"><div class="t"><span class="n">2</span><div><b>من أنا؟ ولماذا أنا هنا؟</b><div class="c">الإنسان والغاية</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">3</span><div><b>كيف أفكر وأعرف؟</b><div class="c">العقل والتدبر</div></div></div><span class="soon">قريباً</span></div>
+  </div>
+  <div class="lv" style="--k:var(--teal)"><small>المستوى 2 · الأسابيع 4 إلى 6</small><h3>أحب أن أفهم</h3>
+   <div class="u"><div class="t"><span class="n">4</span><div><b>هل كل ما أسمعه صحيح؟</b><div class="c">التثبت</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">5</span><div><b>كيف أفهم العالم من حولي؟</b><div class="c">التفكر والآيات</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">6</span><div><b>لماذا نختلف؟</b><div class="c">التعارف والاختلاف</div></div></div><span class="soon">قريباً</span></div>
+  </div>
+  <div class="lv" style="--k:var(--grape)"><small>المستوى 3 · الأسابيع 7 إلى 9</small><h3>أتعلم كيف أفكر</h3>
+   <div class="u"><div class="t"><span class="n">7</span><div><b>ما الفرق بين الحق والباطل؟</b><div class="c">الحق والميزان</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">8</span><div><b>لماذا العدل أساس الحياة؟</b><div class="c">العدل والمسؤولية</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">9</span><div><b>كيف نفهم قصص القرآن؟</b><div class="c">العبرة والسنن</div></div></div><span class="soon">قريباً</span></div>
+  </div>
+  <div class="lv" style="--k:var(--leaf)"><small>المستوى 4 · الأسابيع 10 إلى 12</small><h3>أرى العالم بعين القرآن</h3>
+   <div class="u"><div class="t"><span class="n">10</span><div><b>لماذا تنهض الأمم وتسقط؟</b><div class="c">الإصلاح والفساد</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">11</span><div><b>كيف أواجه الأفكار المغلوطة؟</b><div class="c">التمييز والاستدلال</div></div></div><span class="soon">قريباً</span></div>
+   <div class="u"><div class="t"><span class="n">12</span><div><b>كيف أجعل القرآن مرجعيتي؟</b><div class="c">التكامل والتطبيق</div></div></div><span class="soon">قريباً</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <h2>للأولياء والمربين</h2>
+ <p>الوثائق المرجعية للبرنامج، لمن يريد فهم فلسفته وطريقة تطبيقه.</p>
+ <div class="refs">
+  <a class="c" href="parents-guide.html" style="--k:var(--teal)"><small>للأولياء</small><h3>دليل الأولياء</h3><p>دور الولي، والمهارات الست، والحوار الأسري، والأسئلة الصعبة، وأسبوع الاكتشاف.</p></a>
+  <a class="c" href="curriculum.html" style="--k:var(--grape)"><small>للمربين</small><h3>منهج الأبناء</h3><p>المستويات الأربعة، والوحدات الاثنتا عشرة بعناصرها الثمانية، ودفتر الطفل.</p></a>
+  <a class="c" href="founding.html" style="--k:var(--leaf)"><small>المرجع</small><h3>الوثيقة التأسيسية</h3><p>الرؤية والرسالة والمبادئ التي لا نتنازل عنها، والنموذج التربوي.</p></a>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="kit">
+  <span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2B2118" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg></span>
+  <div><h3>الحقيبة الأسرية الكاملة</h3><p>في نهاية الموسم نجمع الوحدات الاثنتي عشرة في حقيبة واحدة: كتاب الطفل، ودليل الولي، والبطاقات، ودفتر الاكتشافات.</p></div>
+ </div>
+</section>
 </main>
-<footer><span class="ad">youtube.com/@Sahebelkawl</span></footer>
+
+<footer>
+ <span>اشتركوا في القناة وفعّلوا الجرس لمتابعة كل جديد</span>
+ <span class="ad">youtube.com/@Sahebelkawl</span>
+</footer>
 </body>
 </html>

@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اللذة المعرفية: منهج الأبناء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Marhey:wght@500;700&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a curriculum for children 8-12 and their parents, bright but orderly
+   IDEA the season's syllabus booklet with a tear-out child notebook at the back
+   PICTURE four rising steps (the four levels), each step carrying its three units
+   COLOUR white ground, petrol #0f4c5c, four level tints from teal to saffron, saffron for verses
+   TYPE Reem Kufi display + Noto Naskh Arabic text, Amiri Quran for verses
+   LAYOUT cover band with the staircase; units as sheets with an 8-element grid; notebook pages print one per A4 */
+:root{color-scheme:light dark;--bg:light-dark(#FFF8EC,#1b1410);--ink:light-dark(#2B2118,#f3ebe0);--mut:light-dark(#6b5d52,#bfb2a4);--pet:light-dark(#0F8B8D,#0F8B8D);--tea:light-dark(#6C4AB6,#b49cf0);--saf:light-dark(#FFC93C,#FFC93C);--tint:light-dark(#ffffff,#2a201a);--line:light-dark(#eadfcd,#3d3028);--card:light-dark(#ffffff,#241b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Tajawal",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Marhey","Tajawal",sans-serif;line-height:1.25;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1040px;margin-inline:auto}
+.cover{background:linear-gradient(160deg,#0F8B8D 0%,#0b7072 55%,#6C4AB6 130%);color:#fff}
+.cover h1{font-size:clamp(40px,7vw,64px);font-weight:700}
+.cover .sub{font-family:"Marhey",sans-serif;font-size:clamp(20px,3vw,28px);color:#FFC93C;margin:6px 0 4px}
+.cover .meta{color:#cfe3e6;font-size:16px;margin:0}
+.cover .lead{max-width:62ch;font-size:18px;margin:22px 0 0;color:#f2f8f8}
+.cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px;position:relative}
+.st{background:#fff;color:#13232a;border-radius:16px;padding:16px 14px 14px;position:relative}
+.st b{display:block;font-family:"Marhey",sans-serif;font-size:clamp(26px,3.4vw,36px);color:var(--pet);line-height:1.1}
+.st small{display:block;color:#4b5f66;font-size:14px;margin:4px 0 10px}
+.st ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.st li{background:#eef5f5;border-radius:10px;padding:6px 10px;font-size:15px;line-height:1.5}
+.st li span{color:#0f4c5c;font-weight:700;margin-inline-end:6px}
+.st:not(:last-child)::after{content:"";position:absolute;inset-inline-end:-12px;top:30px;width:12px;height:3px;background:#ffd48a}
+.arc{margin-top:14px;font-size:15px;color:#cfe3e6}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .scroll{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);max-width:1140px;margin-inline:auto}
+nav.toc a{flex:none;color:var(--pet);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:999px;min-height:40px}
+:root[data-theme=dark] nav.toc a{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav.toc a{color:var(--tea)}}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--tint);outline:none}
+.part{font-size:clamp(30px,4.5vw,44px);color:var(--pet);margin-bottom:8px}
+:root[data-theme=dark] .part{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .part{color:var(--tea)}}
+.partnote{color:var(--mut);margin:0 0 8px}
+section.ch{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
+section.ch h2{font-size:clamp(23px,3vw,28px);margin-bottom:12px}
+section.ch h2 i{font-style:normal;display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#FF6B5B;color:#fff;font-size:.8em;margin-inline-end:10px;vertical-align:middle}
+p{margin:0 0 12px;max-width:70ch}
+ul.dot{margin:0 0 14px;padding-inline-start:22px}
+ul.dot li{margin-bottom:4px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:10px 0 16px}
+.card{background:var(--tint);border-radius:18px;padding:18px;border-top:6px solid #FFC93C;box-shadow:0 2px 0 var(--line)}
+.card h3{font-size:20px;color:var(--pet);margin-bottom:6px}
+:root[data-theme=dark] .card h3{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card h3{color:var(--tea)}}
+.card p{margin:0;font-size:16px}
+.ages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.age{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);display:flex;flex-direction:column}
+.age .yr{font-family:"Marhey",sans-serif;font-size:22px;color:var(--tea);white-space:nowrap}
+.age h3{font-size:19px;margin:2px 0 6px}
+.age q{display:block;font-weight:700;margin-bottom:8px;quotes:"«" "»"}
+.age ul{margin:0 0 10px;padding-inline-start:18px;font-size:15.5px;flex:1}
+.age .goal{background:var(--tint);border-radius:8px;padding:6px 10px;font-size:15px}
+.age .note{font-size:14px;color:var(--mut);margin-top:8px;line-height:1.6}
+.tw{overflow-x:auto;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{text-align:start;font-family:"Marhey",sans-serif;font-weight:500;color:var(--mut);border-bottom:2px solid var(--pet);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td.n{white-space:nowrap;color:var(--tea);font-weight:700;width:1%}
+.aya{background:var(--tint);border-inline-start:4px solid var(--saf);border-radius:10px;padding:14px 18px;margin:10px 0 14px}
+.aya .q{font-family:"Amiri Quran","Amiri",serif;font-size:22px;line-height:2.1}
+.aya .r{font-size:15px;color:var(--mut);white-space:nowrap}
+.scenes{display:grid;gap:8px;margin:10px 0}
+.sc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.sc .t{font-family:"Marhey",sans-serif;color:var(--pet);white-space:nowrap;font-size:16px}
+:root[data-theme=dark] .sc .t{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sc .t{color:var(--tea)}}
+.sc h3{font-size:18px;margin-bottom:2px}
+.sc p{margin:0;font-size:16px}
+.out{background:var(--pet);color:#fff;border-radius:12px;padding:12px 16px;font-weight:700}
+.motto{font-family:"Marhey",sans-serif;font-size:clamp(21px,2.8vw,26px);line-height:1.6;color:var(--pet);border-block:2px solid var(--saf);padding:16px 0;margin:14px 0;max-width:none}
+:root[data-theme=dark] .motto{color:#FFC93C}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .motto{color:#FFC93C}}
+.rule{background:var(--tint);border-radius:12px;padding:14px 16px;font-weight:600}
+.new{display:inline-block;font-size:13px;background:var(--saf);color:#13232a;border-radius:999px;padding:0 8px;margin-inline-start:6px;vertical-align:middle;font-weight:600}
+ol.num{padding-inline-start:24px;margin:0 0 14px}
+ol.num li{margin-bottom:6px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px;margin:12px 0}
+.kpi div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.kpi b{display:block;color:var(--tea);font-family:"Marhey",sans-serif;font-size:20px}
+.scale{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.scale span{background:var(--tint);border-radius:999px;padding:2px 12px;font-size:14px}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-top:16px;background:var(--card)}
+summary{cursor:pointer;font-family:"Marhey",sans-serif;font-size:18px;min-height:32px}
+footer{background:var(--pet);color:#e6f1f2;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+.chan{background:#fff;color:#0f4c5c;border:2px solid #2a9d8f;border-radius:999px;padding:4px 14px;font-weight:700;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-width:820px){.cycle,.ages{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(2)::after{display:none}}
+@media(max-width:520px){.cycle,.ages{grid-template-columns:minmax(0,1fr)}.st::after{display:none}.sc{grid-template-columns:minmax(0,1fr)}.aya .q{font-size:20px}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 5px}}
+
+.draft{display:inline-block;border:2px solid #ffd48a;color:#FFC93C;border-radius:8px;padding:0 12px;font-family:"Marhey",sans-serif;font-size:16px;margin-bottom:10px}
+.stairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end;margin-top:28px}
+.lv{background:#fff;color:#13232a;border-radius:16px 16px 6px 6px;padding:14px;display:flex;flex-direction:column;gap:6px;border-top:8px solid}
+.lv b{font-family:"Marhey",sans-serif;font-size:clamp(19px,2.2vw,24px);line-height:1.2;color:#0f4c5c}
+.lv small{font-size:13px;color:#4b5f66}
+.lv a{color:#13232a;text-decoration:none;background:#eef5f5;border-radius:8px;padding:6px 10px;font-size:15px;line-height:1.45;min-height:40px;display:flex;align-items:center}
+.lv a:hover,.lv a:focus-visible{background:#ffe7bd;outline:none}
+.l1{border-color:#4cc2b3}.l2{border-color:#2a9d8f;min-height:0}.l3{border-color:#e9a23b}.l4{border-color:#d9822b}
+@media(min-width:821px){.l1{margin-top:90px}.l2{margin-top:60px}.l3{margin-top:30px}}
+.eight{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 14px}
+.eight div{background:var(--tint);border-radius:12px;padding:10px 12px;font-size:16px;display:flex;gap:10px;align-items:center}
+.eight b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--pet);color:#fff;font-family:"Marhey",sans-serif}
+.unit{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
+.uh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-bottom:10px}
+.un{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--pet);color:#fff;font-family:"Marhey",sans-serif;font-size:28px}
+.unit h2{font-size:clamp(24px,3.2vw,30px)}
+.tag{display:inline-block;font-size:13.5px;border-radius:999px;padding:1px 10px;margin-bottom:4px;color:#13232a}
+.t1{background:#c9eee9}.t2{background:#bfe3de}.t3{background:#fbe2b8}.t4{background:#f6cfa6}
+.sit{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;max-width:none}
+.sit b{color:var(--tea)}
+.ayat{background:var(--tint);border-inline-start:4px solid var(--saf);border-radius:10px;padding:8px 18px;margin:10px 0}
+.ayat p{margin:6px 0;max-width:none}
+.ayat .q{font-family:"Amiri Quran","Amiri",serif;font-size:21px;line-height:2.1}
+.ayat .r{font-size:14px;color:var(--mut);white-space:nowrap}
+.el{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.el div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);font-size:15.5px;line-height:1.7}
+.el b{display:block;font-family:"Marhey",sans-serif;font-weight:500;color:var(--tea);font-size:16px}
+.el .nb{background:var(--pet);color:#fff;border-color:var(--pet)}
+.el .nb b{color:#FFC93C}
+.el .old{border-style:dashed}
+.el .old b{color:#c27014}
+.nbk{display:grid;grid-template-columns:repeat(auto-fill,minmax(17em,1fr));gap:14px}
+.pg{background:#fff;color:#13232a;border:1px solid #d6e3e5;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 0 #d6e3e5}
+.pgh{display:flex;gap:10px;align-items:center}
+.pn{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#0f4c5c;color:#fff;font-family:"Marhey",sans-serif;font-size:20px}
+.pgh small{display:block;font-size:13px;color:#4b5f66}
+.pgh b{font-family:"Marhey",sans-serif;font-size:18px;line-height:1.3}
+.ln{display:flex;gap:16px;font-size:14px;color:#4b5f66}
+.ln span{flex:1;border-bottom:1px dotted #9fb4ba}
+.pq{margin:0;font-weight:700;color:#0f4c5c}
+.lines{height:150px;background:repeating-linear-gradient(to bottom,transparent 0 29px,#cfdfe2 29px 30px)}
+.draw{height:120px;border:2px dashed #e9a23b;border-radius:10px;display:grid;place-items:center;color:#9a6a1f;font-size:14px}
+.foot{font-size:13px;color:#4b5f66;text-align:center}
+@media(max-width:900px){.el{grid-template-columns:repeat(2,minmax(0,1fr))}.eight{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.stairs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.stairs,.el{grid-template-columns:minmax(0,1fr)}.un{width:46px;height:46px;font-size:22px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut);font-family:"Marhey",sans-serif}}
+@media print{nav.toc,footer,.draft{display:none}body{background:#fff;color:#000}.nbk{display:block}.pg{break-before:page;min-height:26cm;border:0;box-shadow:none}.lines{height:12cm}.draw{height:7cm}.unit{break-inside:avoid-page}}
+
+.cc{display:inline-block;font-size:13.5px;border-radius:999px;padding:1px 10px;margin-bottom:4px;background:var(--pet);color:#fff}
+.sq{font-weight:600;max-width:none;margin:8px 0}
+.sq b{color:var(--tea)}
+.outc{max-width:none;margin:10px 0 0;background:#fff4dd;color:#13232a;border-radius:12px;padding:10px 16px}
+.outc b{color:#9a5b0c}
+.kpi6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 14px}
+.kpi6 div{background:var(--tint);border-radius:12px;padding:10px 14px}
+.bars{display:flex;gap:4px;margin:12px 0 6px;border-radius:12px;overflow:hidden}
+.bars div{background:var(--pet);color:#fff;padding:12px 10px;font-size:14.5px;line-height:1.45}
+.bars div:nth-child(even){background:var(--tea)}
+.bars div:last-child{background:var(--saf);color:#13232a}
+.bars b{display:block;font-family:"Marhey",sans-serif;font-size:17px;white-space:nowrap}
+@media(max-width:900px){.kpi6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.bars{flex-direction:column}.bars div{flex:none !important}.kpi6{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band cover">
+ <div class="wrap">
+  <span class="draft">مسودة 2</span>
+  <h1>منهج الأبناء</h1>
+  <p class="sub">رحلة الطفل مع القرآن · الموسم الأول</p>
+  <p class="meta">برنامج «اللذة المعرفية» · اكتشف العالم بعين القرآن · المرحلة الثالثة · من 8 إلى 12 سنة · 12 أسبوعاً · برنامج للأطفال مع دليل للأولياء</p>
+  <p class="lead">الهدف الاستراتيجي: ألا ينتهي الموسم الأول بطفل يعرف معلومات عن القرآن، بل بطفل بدأ يستخدم القرآن لفهم ما يراه ويسمعه ويعيشه.</p>
+  <div class="stairs" aria-label="المستويات الأربعة ووحداتها">
+   <div class="lv l1"><b>أحب أن أكتشف</b><small>المستوى 1 · الأسابيع 1 إلى 3</small><a href="#w1">1. لماذا نحتاج إلى القرآن؟</a><a href="#w2">2. من أنا؟ ولماذا أنا هنا؟</a><a href="#w3">3. كيف أفكر وأعرف؟</a></div>
+   <div class="lv l2"><b>أحب أن أفهم</b><small>المستوى 2 · الأسابيع 4 إلى 6</small><a href="#w4">4. هل كل ما أسمعه صحيح؟</a><a href="#w5">5. كيف أفهم العالم من حولي؟</a><a href="#w6">6. لماذا نختلف؟</a></div>
+   <div class="lv l3"><b>أتعلم كيف أفكر</b><small>المستوى 3 · الأسابيع 7 إلى 9</small><a href="#w7">7. ما الفرق بين الحق والباطل؟</a><a href="#w8">8. لماذا العدل أساس الحياة؟</a><a href="#w9">9. كيف نفهم قصص القرآن؟</a></div>
+   <div class="lv l4"><b>أرى العالم بعين القرآن</b><small>المستوى 4 · الأسابيع 10 إلى 12</small><a href="#w10">10. لماذا تنهض الأمم وتسقط؟</a><a href="#w11">11. كيف أواجه الأفكار المغلوطة؟</a><a href="#w12">12. كيف أجعل القرآن مرجعيتي؟</a></div>
+  </div>
+ </div>
+</header>
+
+<nav class="toc" aria-label="أقسام المنهج"><div class="scroll">
+ <a href="#choices">القرارات</a><a href="#goal">الهدف</a><a href="#levels">المستويات</a><a href="#model">بناء الوحدة</a><a href="#session">الجلسة</a><a href="#align">مع دليل الأولياء</a><a href="#units">الوحدات</a><a href="#kit">الحقيبة</a><a href="#quality">معيار الجودة</a><a href="#order">ترتيب الإنتاج</a><a href="#notebook">دفتر الطفل</a>
+</div></nav>
+
+<main class="band"><div class="wrap">
+
+<section class="ch" id="choices">
+ <h2><i>1</i>القرارات المعتمدة للموسم الأول</h2>
+ <div class="grid3">
+  <div class="card"><h3>الفئة العمرية: 8 إلى 12 سنة</h3><p>عناوين الوحدات تناسب هذه الفئة، وهي الأقرب إلى جمهور القناة. وفي كل وحدة «تحدٍّ للأكبر» لمن هم بين 10 و 12 سنة. نوسّع نحو الأصغر والأكبر في المواسم التالية.</p></div>
+  <div class="card"><h3>الشكل: برنامج للأطفال مع دليل للأولياء</h3><p>يعيش الطفل وحدة كل أسبوع، ويعيش الولي وحدته في الأسبوع نفسه. ويُبنى المحتوى المرئي للقناة على الوحدات لاحقاً، وتُضاف اللقاءات بعد التجربة.</p></div>
+  <div class="card"><h3>المدة: 12 أسبوعاً</h3><p>موسم تجريبي يُقاس أثره في الأسبوع الأول والأسبوع الأخير بمؤشرات دليل الأولياء الستة.</p></div>
+ </div>
+</section>
+
+<section class="ch" id="goal">
+ <h2><i>2</i>الهدف النهائي للموسم</h2>
+ <p>تكوين طفل:</p>
+ <div class="kpi6">
+  <div>يحب اكتشاف المعاني في القرآن.</div><div>يعرف كيف يسأل ويبحث ويتدبر.</div><div>يربط المفاهيم القرآنية بالحياة.</div>
+  <div>يميّز بين المعلومة والرأي والادعاء.</div><div>يتعلم الاحتكام إلى القرآن في تقييم المواقف.</div><div>يبدأ في بناء منظومة قيم وتصورات مستندة إلى الهداية القرآنية.</div>
+ </div>
+ <p class="rule">تنبيه تربوي: بناء المرجعية عملية تراكمية طويلة، ولا يمكن اعتبار إكمال 12 أسبوعاً دليلاً على اكتمالها.</p>
+</section>
+
+<section class="ch" id="levels">
+ <h2><i>3</i>المستويات الأربعة: رحلة الطفل مع القرآن</h2>
+ <div class="tw"><table>
+  <thead><tr><th>المستوى</th><th>ما يعيشه الطفل</th><th>في مبدأ البرنامج</th></tr></thead>
+  <tbody>
+   <tr><td class="n">1. أحب أن أكتشف</td><td>الدهشة، والفضول، وحب المعرفة، والتأمل في الكون.</td><td>أقرأ</td></tr>
+   <tr><td class="n">2. أحب أن أفهم</td><td>اكتشاف المفاهيم القرآنية، وفهم المعاني والروابط.</td><td>أكتشف</td></tr>
+   <tr><td class="n">3. أتعلم كيف أفكر</td><td>الاستدلال، والتثبت، والتمييز بين الحق والباطل.</td><td>أفهم</td></tr>
+   <tr><td class="n">4. أرى العالم بعين القرآن</td><td>بناء التصورات والمواقف والاختيارات وفق الهداية القرآنية.</td><td>أعيش</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<section class="ch" id="model">
+ <h2><i>4</i>كيف نبني كل وحدة تعليمية؟</h2>
+ <p>كل وحدة تتكون من ثمانية عناصر، وتطبّق في جلسة الأسرة الأسبوعية (30 إلى 40 دقيقة):</p>
+ <div class="eight">
+  <div><b>1</b>سؤال مثير للفضول</div><div><b>2</b>موقف من الحياة</div><div><b>3</b>آيات قرآنية محورية</div><div><b>4</b>اكتشاف المفهوم</div>
+  <div><b>5</b>حوار بين الولي والطفل</div><div><b>6</b>نشاط معرفي</div><div><b>7</b>تطبيق عملي</div><div><b>8</b>اكتشاف في دفتري</div>
+ </div>
+ <p class="rule">المبدأ الحاكم: كل وحدة تنتج اكتشافاً معرفياً واحداً، ومفهوماً قرآنياً واحداً، وتطبيقاً واقعياً واحداً.</p>
+</section>
+
+<section class="ch" id="session">
+ <h2><i>5</i>القالب الموحد للجلسة الأسبوعية: 30 إلى 40 دقيقة</h2>
+ <p>قالب ثابت لكل الوحدات، تتغير فيه الأنشطة والأسئلة فقط. ويتبعه دليل الأولياء أيضاً.</p>
+ <div class="bars">
+  <div style="flex:4"><b>3 إلى 5 د</b>شرارة الفضول: سؤال أو لغز أو موقف محيّر.</div>
+  <div style="flex:6"><b>5 إلى 7 د</b>استكشاف الموضوع: قصة أو تجربة أو موقف من الواقع.</div>
+  <div style="flex:6"><b>5 إلى 7 د</b>اللقاء بالقرآن: قراءة الآيات وفهم سياقها ومعانيها.</div>
+  <div style="flex:9"><b>8 إلى 10 د</b>رحلة الاكتشاف: الحوار واستخراج المفهوم والاستدلال.</div>
+  <div style="flex:5"><b>5 إلى 6 د</b>تحدي الأسرة: تطبيق عملي أو لعبة معرفية.</div>
+  <div style="flex:4"><b>4 إلى 5 د</b>اكتشاف الأسبوع: تسجيله في دفتر الطفل.</div>
+ </div>
+</section>
+
+<section class="ch" id="align">
+ <h2><i>6</i>أسبوع الطفل وأسبوع الولي</h2>
+ <p>يعيش الولي والطفل الموضوع نفسه في الأسبوع نفسه. كل وحدة من دليل الأولياء تمتد أسبوعين، وتخدم وحدتين من منهج الأبناء:</p>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>الأسبوع</th><th>وحدة الطفل</th><th>وحدة الولي</th><th>ما يركّز عليه الولي هذا الأسبوع</th></tr></thead>
+  <tbody>
+   <tr><td class="n" data-l="الأسبوع">0</td><td data-l="وحدة الطفل">أسبوع الاكتشاف التمهيدي</td><td data-l="وحدة الولي">تحدي الأيام السبعة</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">تهيئة الأسرة، وملء جدول القياس الأول.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">1</td><td data-l="وحدة الطفل">لماذا نحتاج إلى القرآن؟</td><td rowspan="2" data-l="وحدة الولي">1. أتدبر مع طفلي</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">وقفة تدبر حول آية واحدة.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">2</td><td data-l="وحدة الطفل">من أنا؟ ولماذا أنا هنا؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">الإصغاء لكلمات الطفل قبل تقديم المعنى.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">3</td><td data-l="وحدة الطفل">كيف أفكر وأعرف؟</td><td rowspan="2" data-l="وحدة الولي">2. أسئلة تفتح العقل</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">أسئلة مفتوحة بدل المحاضرة.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">4</td><td data-l="وحدة الطفل">هل كل ما أسمعه صحيح؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">السؤال: «ما الذي يجعلك تعتقد أن هذا صحيح؟»</td></tr>
+   <tr><td class="n" data-l="الأسبوع">5</td><td data-l="وحدة الطفل">كيف أفهم العالم من حولي؟</td><td rowspan="2" data-l="وحدة الولي">3. الآية والواقع</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">ربط دون تكلف، ودون ربط علمي تعسفي.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">6</td><td data-l="وحدة الطفل">لماذا نختلف؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">الانطلاق من موقف حقيقي في البيت أو المدرسة.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">7</td><td data-l="وحدة الطفل">ما الفرق بين الحق والباطل؟</td><td rowspan="2" data-l="وحدة الولي">4. الأسئلة الصعبة</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">استقبال السؤال الصعب وخيط الجواب.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">8</td><td data-l="وحدة الطفل">لماذا العدل أساس الحياة؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">«لماذا يوجد الظلم؟» من جدول الأسئلة الصعبة.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">9</td><td data-l="وحدة الطفل">كيف نفهم قصص القرآن؟</td><td rowspan="2" data-l="وحدة الولي">5. التفسير والتأويل</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">قراءة القصة في تفسير معتبر قبل الجلسة.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">10</td><td data-l="وحدة الطفل">لماذا تنهض الأمم وتسقط؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">السنن كما فهمها المفسرون، لا كما نتخيلها.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">11</td><td data-l="وحدة الطفل">كيف أواجه الأفكار المغلوطة؟</td><td rowspan="2" data-l="وحدة الولي">6. القدوة</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">أن يرى الطفل والديه يسألان عن الدليل.</td></tr>
+   <tr><td class="n" data-l="الأسبوع">12</td><td data-l="وحدة الطفل">كيف أجعل القرآن مرجعيتي؟</td><td data-l="ما يركّز عليه الولي هذا الأسبوع">مشروع الأسرة، وجدول القياس الثاني.</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<h2 class="part" id="units">الوحدات الاثنتا عشرة</h2>
+<p class="partnote">النصوص أدناه مقترحة للولي، يكيّفها بكلماته. الحوار مثال لا يُقرأ حرفياً.</p>
+
+<article class="unit" id="w1">
+ <div class="uh"><span class="un">1</span><div><span class="tag t1">المستوى 1 · الأسبوع 1</span> <span class="cc">المفهوم المركزي: الهداية</span><h2>لماذا نحتاج إلى القرآن؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> أسرة تصل إلى مدينة لا تعرفها، بلا خريطة ولا دليل. كيف تجد طريقها؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> إذا كانت لدينا عيون نرى بها وآذان نسمع بها وعقول نفكر بها، فلماذا نحتاج إلى الهداية؟</p>
+ <div class="ayat"><p><span class="q">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</span> <span class="r">الإسراء: 9</span></p><p><span class="q">﴿ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ﴾</span> <span class="r">البقرة: 2</span></p><p><span class="q">﴿وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِّكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ﴾</span> <span class="r">النحل: 89</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>الهداية: القرآن يدلّنا على أقوم طريق، كما تدلّ الخريطة المسافر.</div>
+  <div><b>الحوار</b>الولي: ماذا يحدث لمن يمشي في مدينة بلا خريطة؟ الطفل: يضيع. الولي: والإنسان في الحياة، ما خريطته؟</div>
+  <div><b>النشاط</b>متاهة على الورق: يحلّها الطفل مرة بلا إشارات، ومرة مع أسهم ترشده، ثم يقارن.</div>
+  <div><b>التطبيق</b>عند قرار صغير هذا الأسبوع نسأل معاً: إلى أين يهدينا القرآن؟</div>
+  <div class="nb"><b>في دفتري</b>القرآن مثل ... لأنه ...</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا قالت الآية «أقوم» ولم تقل «قويم»؟ ابحث مع والديك في تفسير ميسّر.</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يفهم الطفل الفرق بين امتلاك المعلومات ومعرفة الطريق الصحيح.</p>
+</article>
+
+<article class="unit" id="w2">
+ <div class="uh"><span class="un">2</span><div><span class="tag t1">المستوى 1 · الأسبوع 2</span> <span class="cc">المفهوم المركزي: الإنسان والغاية</span><h2>من أنا؟ ولماذا أنا هنا؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> في المدرسة سُئل الطفل: ماذا تريد أن تصبح؟ لكن لم يسأله أحد: لماذا أنت موجود؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> هل الإنسان موجود فقط ليأكل ويلعب وينام؟</p>
+ <div class="ayat"><p><span class="q">﴿لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ﴾</span> <span class="r">التين: 4</span></p><p><span class="q">﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ﴾</span> <span class="r">الذاريات: 56</span></p><p><span class="q">﴿وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ﴾</span> <span class="r">الإسراء: 70</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>الإنسان مكرَّم، خُلق في أحسن صورة، ولوجوده غاية: أن يعبد الله، والعبادة تشمل كل عمل نافع بنية صالحة.</div>
+  <div><b>الحوار</b>الولي: لو صنعتَ لعبة، ألا يكون لها هدف؟ الطفل: بلى. الولي: فما هدف الإنسان كما تقول الآية؟</div>
+  <div><b>النشاط</b>بطاقة «هويتي»: ثلاث مواهب عندي، وكيف أستعمل كل واحدة في الخير.</div>
+  <div><b>التطبيق</b>عمل نافع واحد هذا الأسبوع، ينويه الطفل لله.</div>
+  <div class="nb"><b>في دفتري</b>أنا موجود لأن ... وموهبتي التي سأستعملها في الخير هي ...</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>اقرأ البقرة: 30، وفكّر: ماذا يعني أن يكون الإنسان «خليفة» في الأرض؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يدرك أن للحياة غاية، وأن الإنسان مسؤول عن اختياراته.</p>
+</article>
+
+<article class="unit" id="w3">
+ <div class="uh"><span class="un">3</span><div><span class="tag t1">المستوى 1 · الأسبوع 3</span> <span class="cc">المفهوم المركزي: العقل والتدبر</span><h2>كيف أفكر وأعرف؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> وُلد أخوك الصغير لا يعرف شيئاً. اليوم يعرف أمه وصوتها وطريق البيت. كيف تعلّم ذلك؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> هل كل شخص يفكر يكون مصيباً؟</p>
+ <div class="ayat"><p><span class="q">﴿وَاللَّهُ أَخْرَجَكُم مِّن بُطُونِ أُمَّهَاتِكُمْ لَا تَعْلَمُونَ شَيْئًا وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۙ لَعَلَّكُمْ تَشْكُرُونَ﴾</span> <span class="r">النحل: 78</span></p><p><span class="q">﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾</span> <span class="r">العلق: 1</span></p><p><span class="q">﴿قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ﴾</span> <span class="r">الزمر: 9</span></p><p><span class="q">﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾</span> <span class="r">طه: 114</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>أدوات المعرفة: السمع والبصر والفؤاد (العقل والقلب)، وهي نعم نشكرها باستعمالها في الحق.</div>
+  <div><b>الحوار</b>الولي: لماذا ذكرت الآية السمع والبصر والفؤاد معاً؟ الطفل: لأننا نتعلم بها. الولي: وأيّها يحكم على ما نسمع ونرى؟</div>
+  <div><b>النشاط</b>صندوق الغموض: يتعرّف الطفل على أشياء مخفية باللمس، ثم بالسمع، ثم بطرح الأسئلة، ويكتشف أن العقل يجمع ما تقدمه الحواس.</div>
+  <div><b>التطبيق</b>قبل أن يحكم على شيء هذا الأسبوع، يسأل نفسه: ماذا سمعت؟ ماذا رأيت؟ ماذا فهمت؟</div>
+  <div class="nb"><b>في دفتري</b>شيء تعلّمته هذا الأسبوع، وبأيّ أداة عرفته: السمع، أم البصر، أم التفكير.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا ختمت الآية بقوله «لعلكم تشكرون»؟ كيف نشكر نعمة العقل؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يميّز تمييزاً أولياً بين المعرفة والظن والرأي.</p>
+</article>
+
+<article class="unit" id="w4">
+ <div class="uh"><span class="un">4</span><div><span class="tag t2">المستوى 2 · الأسبوع 4</span> <span class="cc">المفهوم المركزي: التثبت</span><h2>هل كل ما أسمعه صحيح؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> وصلت رسالة في مجموعة الأقسام: «غداً عطلة!». فرح الجميع، ثم تبيّن أن الخبر غير صحيح.</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> إذا أخبرك صديق بخبر مثير، فهل يصبح الخبر صحيحاً بمجرد أنه قاله؟</p>
+ <div class="ayat"><p><span class="q">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ﴾</span> <span class="r">الحجرات: 6</span></p><p><span class="q">﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ﴾</span> <span class="r">الإسراء: 36</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>التثبت: لا أصدّق الخبر ولا أنشره حتى أتبيّن، لأن الخبر الكاذب قد يؤذي أناساً.</div>
+  <div><b>الحوار</b>الولي: أخبرك صديقك بخبر، وقال إنه صحيح، فهل تصدقه مباشرة؟ الطفل: إذا كان صديقي، نعم. الولي: وكيف نتأكد؟</div>
+  <div><b>النشاط</b>لعبة الهمس: تنتقل جملة بين أفراد الأسرة همساً، ثم نقارن آخرها بأولها.</div>
+  <div><b>التطبيق</b>قاعدة يتفق عليها الطفل والولي: لا أنشر خبراً قبل التحقق منه.</div>
+  <div class="nb"><b>في دفتري</b>خبر سمعته هذا الأسبوع، وكيف تحققت منه.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>ثلاثة أسئلة تسألها قبل تصديق خبر على الإنترنت: من قاله؟ ما دليله؟ هل نقله مصدر موثوق؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يكتسب عادة عدم تصديق الأخبار أو نشرها دون تحقق.</p>
+</article>
+
+<article class="unit" id="w5">
+ <div class="uh"><span class="un">5</span><div><span class="tag t2">المستوى 2 · الأسبوع 5</span> <span class="cc">المفهوم المركزي: التفكر والآيات</span><h2>كيف أفهم العالم من حولي؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> كل يوم يأتي الليل ثم النهار. نراه كثيراً فلا نتوقف عنده. هل هو أمر عادي فعلاً؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> ماذا يمكن أن نتعلم من طائر أو نبتة أو تعاقب الليل والنهار؟</p>
+ <div class="ayat"><p><span class="q">﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ﴾</span> <span class="r">آل عمران: 190</span></p><p><span class="q">﴿أَفَلَا يَنظُرُونَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ﴾</span> <span class="r">الغاشية: 17</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>التفكر: الكون كتاب مفتوح، وكل مخلوق «آية» تدلّ على الخالق لمن ينظر ويفكر.</div>
+  <div><b>الحوار</b>الولي: لماذا قالت الآية «آيات» عن الليل والنهار؟ الطفل: لأنها علامات؟ الولي: علامات على ماذا؟</div>
+  <div><b>النشاط</b>جولة تأمل في حديقة أو شرفة: يختار الطفل مخلوقاً واحداً، يرسمه، ويكتب ثلاثة أسئلة عنه.</div>
+  <div><b>التطبيق</b>دقيقة تأمل يومية: ينظر إلى السماء أو نبتة، ويقول ما أدهشه.</div>
+  <div class="nb"><b>في دفتري</b>رسمة المخلوق الذي تأملته، وسؤال واحد ما زال يحيّرني.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا يدعونا القرآن إلى التفكر في الكون، لكنه ليس كتاب علوم؟ ناقش مع والديك.</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> ينمّي الملاحظة والتفكر، ويميّز بين الحقيقة العلمية والتأمل الشخصي.</p>
+</article>
+
+<article class="unit" id="w6">
+ <div class="uh"><span class="un">6</span><div><span class="tag t2">المستوى 2 · الأسبوع 6</span> <span class="cc">المفهوم المركزي: التعارف والاختلاف</span><h2>لماذا نختلف؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> زميل جديد في القسم يتكلم لغة أخرى ولون بشرته مختلف. بعض التلاميذ ضحكوا منه.</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> لماذا لا يفكر جميع الناس بالطريقة نفسها؟</p>
+ <div class="ayat"><p><span class="q">﴿يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾</span> <span class="r">الحجرات: 13</span></p><p><span class="q">﴿وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ﴾</span> <span class="r">الروم: 22</span></p><p><span class="q">﴿وَلَوْ شَاءَ رَبُّكَ لَجَعَلَ النَّاسَ أُمَّةً وَاحِدَةً ۖ وَلَا يَزَالُونَ مُخْتَلِفِينَ﴾</span> <span class="r">هود: 118</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>الاختلاف آية من آيات الله، وغايته التعارف، والميزان عند الله التقوى لا اللون ولا اللغة.</div>
+  <div><b>الحوار</b>الولي: لو كان الناس كلهم متشابهين تماماً، كيف ستكون الحياة؟ الطفل: مملة! الولي: فماذا تريد الآية منّا أن نفعل مع المختلف؟</div>
+  <div><b>النشاط</b>خريطة التعارف: يكتب الطفل أسماء أشخاص يعرفهم من بلدان أو لغات مختلفة، وشيئاً تعلّمه من كل واحد.</div>
+  <div><b>التطبيق</b>يتعرّف على زميل مختلف عنه، ويسأله سؤالاً عن بلده أو لغته.</div>
+  <div class="nb"><b>في دفتري</b>شخص مختلف عني تعلّمت منه ...</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>ما الفرق بين اختلاف الألوان واللغات، واختلاف الآراء؟ متى يكون الاختلاف في الرأي مقبولاً؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يفهم أن الاختلاف لا يلغي كرامة الإنسان ولا يمنع التعاون.</p>
+</article>
+
+<article class="unit" id="w7">
+ <div class="uh"><span class="un">7</span><div><span class="tag t3">المستوى 3 · الأسبوع 7</span> <span class="cc">المفهوم المركزي: الحق والميزان</span><h2>ما الفرق بين الحق والباطل؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> إعلان يَعِد بأن مشروباً يجعلك الأقوى في الفريق. يبدو مقنعاً جداً. فهل كل ما يلمع حقيقي؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> هل الشيء الذي يصفق له الجميع يصبح حقاً؟</p>
+ <div class="ayat"><p><span class="q">﴿فَأَمَّا الزَّبَدُ فَيَذْهَبُ جُفَاءً ۖ وَأَمَّا مَا يَنفَعُ النَّاسَ فَيَمْكُثُ فِي الْأَرْضِ﴾</span> <span class="r">الرعد: 17</span></p><p><span class="q">﴿وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ ۚ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا﴾</span> <span class="r">الإسراء: 81</span></p><p><span class="q">﴿بَلْ نَقْذِفُ بِالْحَقِّ عَلَى الْبَاطِلِ فَيَدْمَغُهُ فَإِذَا هُوَ زَاهِقٌ﴾</span> <span class="r">الأنبياء: 18</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>الباطل كالزبد: يعلو ويلفت النظر ثم يذهب، والحق كالماء: هادئ، نافع، يبقى.</div>
+  <div><b>الحوار</b>الولي: لماذا شبّه القرآن الباطل بالزبد؟ الطفل: لأنه يختفي. الولي: وما الذي يبقى؟ وكيف نعرفه؟</div>
+  <div><b>النشاط</b>تجربة: نرجّ قارورة فيها ماء وقليل من الصابون، ونراقب الرغوة وهي تزول والماء يبقى.</div>
+  <div><b>التطبيق</b>يختار الطفل شيئاً «يلمع» في حياته (إعلان، لعبة، كلام) ويسأل: هل هو زبد أم ماء ينفع؟</div>
+  <div class="nb"><b>في دفتري</b>شيء بدا لي حقاً، ثم اكتشفت أنه زبد.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>اقرأ الرعد: 17 كاملة مع تفسير ميسّر: ما المثلان اللذان ضربهما الله فيها؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> لا يخلط بين كثرة المؤيدين وصحة الفكرة.</p>
+</article>
+
+<article class="unit" id="w8">
+ <div class="uh"><span class="un">8</span><div><span class="tag t3">المستوى 3 · الأسبوع 8</span> <span class="cc">المفهوم المركزي: العدل والمسؤولية</span><h2>لماذا العدل أساس الحياة؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> في المباراة انحاز الحَكَم إلى فريق صديقه. غضب الجميع، وتوقف اللعب.</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> هل نكون عادلين عندما ننصف صديقنا ونظلم من لا نحبه؟</p>
+ <div class="ayat"><p><span class="q">﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾</span> <span class="r">النحل: 90</span></p><p><span class="q">﴿وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ﴾</span> <span class="r">المائدة: 8</span></p><p><span class="q">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَوِ الْوَالِدَيْنِ وَالْأَقْرَبِينَ﴾</span> <span class="r">النساء: 135</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>العدل: أن أعطي كل ذي حق حقه، حتى مع من لا أحبه. بالعدل تستقيم اللعبة والأسرة والمجتمع.</div>
+  <div><b>الحوار</b>الولي: لماذا توقف اللعب حين ظلم الحكم؟ الطفل: لأن لا أحد يثق به. الولي: وماذا تقول الآية عن العدل مع من لا نحب؟</div>
+  <div><b>النشاط</b>قسمة الكعكة: يقطع أحد الأخوين، ويختار الآخر أولاً. ماذا يحدث للقسمة؟ ولماذا؟</div>
+  <div><b>التطبيق</b>موقف واحد هذا الأسبوع ينصف فيه الطفل غيره، ولو كان على حساب نفسه.</div>
+  <div class="nb"><b>في دفتري</b>موقف كنتُ فيه عادلاً، أو تمنيت أن أكون.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا قالت الآية إن العدل «أقرب للتقوى»؟ وما الفرق بين العدل والمساواة؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يفهم أن العدل لا يتغير بحسب المحبة والمصلحة.</p>
+</article>
+
+<article class="unit" id="w9">
+ <div class="uh"><span class="un">9</span><div><span class="tag t3">المستوى 3 · الأسبوع 9</span> <span class="cc">المفهوم المركزي: العبرة والسنن</span><h2>كيف نفهم قصص القرآن؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> الطفل يحب القصص الخيالية. لكن قصص القرآن حقيقية، فلماذا يقصّها الله علينا؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> لماذا لا يروي القرآن القصص لمجرد التسلية؟</p>
+ <div class="ayat"><p><span class="q">﴿نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ﴾</span> <span class="r">يوسف: 3</span></p><p><span class="q">﴿لَقَدْ كَانَ فِي قَصَصِهِمْ عِبْرَةٌ لِّأُولِي الْأَلْبَابِ﴾</span> <span class="r">يوسف: 111</span></p><p><span class="q">﴿وَكُلًّا نَّقُصُّ عَلَيْكَ مِنْ أَنبَاءِ الرُّسُلِ مَا نُثَبِّتُ بِهِ فُؤَادَكَ﴾</span> <span class="r">هود: 120</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>العبرة: قصص القرآن حق، تُقصّ علينا لنعبر منها إلى حياتنا، لا لمجرد التسلية.</div>
+  <div><b>الحوار</b>الولي: ماذا فعل إخوة يوسف حين حسدوه؟ وماذا فعل يوسف حين قدر عليهم؟ الطفل: سامحهم. الولي: ماذا نتعلم من ذلك؟</div>
+  <div><b>النشاط</b>خريطة القصة لمشهد من سورة يوسف: الموقف، القرار، العاقبة، العبرة.</div>
+  <div><b>التطبيق</b>حين يحسّ بالغيرة أو الظلم هذا الأسبوع، يتذكر موقف يوسف عليه السلام.</div>
+  <div class="nb"><b>في دفتري</b>عبرة من قصة يوسف أحتاجها في حياتي.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا وصف الله قصة يوسف بأنها «أحسن القصص»؟ اذكر سببين.</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> ينتقل من متابعة الأحداث إلى فهم الدلالات والعبر.</p>
+</article>
+
+<article class="unit" id="w10">
+ <div class="uh"><span class="un">10</span><div><span class="tag t4">المستوى 4 · الأسبوع 10</span> <span class="cc">المفهوم المركزي: الإصلاح والفساد</span><h2>لماذا تنهض الأمم وتسقط؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> بنى الأطفال برجاً عالياً من المكعبات على قاعدة مائلة. سقط البرج كله بلمسة.</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> هل تتقدم المجتمعات بمجرد امتلاك المال؟</p>
+ <div class="ayat"><p><span class="q">﴿إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ﴾</span> <span class="r">الرعد: 11</span></p><p><span class="q">﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾</span> <span class="r">هود: 117</span></p><p><span class="q">﴿وَلَا تَبْغِ الْفَسَادَ فِي الْأَرْضِ ۖ إِنَّ اللَّهَ لَا يُحِبُّ الْمُفْسِدِينَ﴾</span> <span class="r">القصص: 77</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>السنن: لله قوانين ثابتة في المجتمعات كما في الطبيعة. التغيير يبدأ من النفس، والإصلاح يحفظ الأمم.</div>
+  <div><b>الحوار</b>الولي: لماذا سقط البرج؟ الطفل: لأن القاعدة ضعيفة. الولي: وما قاعدة الأمة القوية كما تفهمها من الآيتين؟</div>
+  <div><b>النشاط</b>برج القيم: يكتب الطفل قيمة على كل مكعب (صدق، عدل، علم، عمل)، ويرى ماذا يحدث حين ننزع واحدة من الأسفل.</div>
+  <div><b>التطبيق</b>يختار الطفل شيئاً واحداً يغيّره في نفسه هذا الأسبوع.</div>
+  <div class="nb"><b>في دفتري</b>شيء أغيّره في نفسي، وكيف سيغيّر ما حولي.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا قالت الآية «مصلحون» ولم تقل «صالحون»؟ ما الفرق؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يدرك دور العمل والإصلاح والمسؤولية في حياة المجتمعات، دون اختزال أسباب قيام الحضارات وسقوطها في عامل واحد.</p>
+</article>
+
+<article class="unit" id="w11">
+ <div class="uh"><span class="un">11</span><div><span class="tag t4">المستوى 4 · الأسبوع 11</span> <span class="cc">المفهوم المركزي: التمييز والاستدلال</span><h2>كيف أواجه الأفكار المغلوطة؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> مقطع منتشر يقول: «لا تحتاج إلى الدراسة لتنجح، المشاهير لم يدرسوا». يصدّقه كثير من الزملاء.</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> كيف نعرف أن الفكرة صحيحة وليست مجرد كلام جميل؟</p>
+ <div class="ayat"><p><span class="q">﴿قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ﴾</span> <span class="r">البقرة: 111</span></p><p><span class="q">﴿وَإِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا﴾</span> <span class="r">النجم: 28</span></p><p><span class="q">﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ﴾</span> <span class="r">الإسراء: 36</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>البرهان: كل فكرة تحتاج دليلاً، والظن والتكرار والشهرة ليست أدلة.</div>
+  <div><b>الحوار</b>الولي: ما دليل صاحب المقطع؟ الطفل: أمثلة عن مشاهير. الولي: وكم شخصاً نجح لأنه درس؟ هل ذكرهم المقطع؟</div>
+  <div><b>النشاط</b>ميزان الفكرة: يأخذ الطفل فكرة من إعلان أو مقطع، ويملأ ثلاث خانات: ماذا تقول؟ ما دليلها؟ ماذا يقول القرآن؟</div>
+  <div><b>التطبيق</b>عندما يسمع فكرة جديدة هذا الأسبوع يسأل بأدب: «ما دليلك؟»</div>
+  <div class="nb"><b>في دفتري</b>فكرة سمعتها، ووزنتها بالدليل.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>ما الفرق بين المثال والدليل؟ ولماذا لا يكفي مثال واحد لإثبات قاعدة؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يكوّن بداية منهج نقدي منضبط بالدليل والإنصاف.</p>
+</article>
+
+<article class="unit" id="w12">
+ <div class="uh"><span class="un">12</span><div><span class="tag t4">المستوى 4 · الأسبوع 12</span> <span class="cc">المفهوم المركزي: التكامل والتطبيق</span><h2>كيف أجعل القرآن مرجعيتي؟</h2></div></div>
+ <p class="sit"><b>الموقف:</b> اختلف الأخوان في أمر، وكل واحد متأكد أنه على حق. إلى من نرجع؟</p>
+ <p class="sq"><b>سؤال الانطلاق:</b> كيف أعرف أن القرآن أصبح يؤثر في طريقة تفكيري؟</p>
+ <div class="ayat"><p><span class="q">﴿فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ﴾</span> <span class="r">النساء: 59</span></p><p><span class="q">﴿وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِ﴾</span> <span class="r">الأنعام: 153</span></p><p><span class="q">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</span> <span class="r">الإسراء: 9</span></p></div>
+ <div class="el">
+  <div><b>المفهوم</b>المرجعية: القرآن والسنة هما الميزان الذي نرجع إليه حين نختلف أو نحتار، وهو الصراط المستقيم الذي يجمعنا.</div>
+  <div><b>الحوار</b>الولي: ماذا تعلّمنا في الأسابيع الماضية عن الخبر والعدل والدليل؟ الطفل يعدّد. الولي: كيف سنستعمل هذا بعد انتهاء الموسم؟</div>
+  <div><b>النشاط</b>بوصلة الأسرة: دائرة كبيرة يكتب فيها الطفل اكتشافاته الاثني عشر، وفي وسطها: القرآن.</div>
+  <div><b>التطبيق</b>مشروع الأسرة: يكتب كل فرد شيئاً واحداً تغيّر في طريقة تفكيره.</div>
+  <div class="nb"><b>في دفتري</b>أجمل اكتشاف في الموسم، وكيف سأستعمله.</div>
+  <div class="old"><b>تحدٍّ للأكبر</b>لماذا جاء «الصراط» مفرداً و«السبل» جمعاً في الآية؟</div>
+ </div>
+ <p class="outc"><b>المخرج:</b> يقدّم تصوراً شخصياً لما تعلّمه، وكيف سيستفيد منه في حياته.</p>
+</article>
+
+<section class="ch" id="kit">
+ <h2><i>7</i>المنتج: حقيبة «اللذة المعرفية» الأسرية</h2>
+ <p>ما نقدّمه للأسرة حقيبة تعليمية متكاملة للموسم الأول، لا مجرد خطة دروس.</p>
+ <div class="grid3">
+  <div class="card"><h3>كتاب الطفل</h3><p>12 وحدة مصورة: قصص وأسئلة وأنشطة.</p></div>
+  <div class="card"><h3>دليل الولي</h3><p>كيفية إدارة الجلسات، والأسئلة، والإجابات التربوية.</p></div>
+  <div class="card"><h3>48 بطاقة</h3><p>بطاقات الآيات والمفاهيم والأسئلة والتحديات.</p></div>
+  <div class="card"><h3>دفتر الاكتشافات</h3><p>لتوثيق رحلة الطفل أسبوعاً بأسبوع.</p></div>
+  <div class="card"><h3>12 فيديو قصيراً</h3><p>فيديو افتتاحي لكل وحدة، مدته 2 إلى 3 دقائق.</p></div>
+  <div class="card"><h3>ملف المتابعة والتقييم</h3><p>لقياس تطور الفهم والتفكير والسلوك.</p></div>
+ </div>
+ <p><b>ملف الأسبوع:</b> فيديو افتتاحي، وقصة أو موقف يثير الفضول، وآيات مع شرح موثق ومبسط، وحوار موجّه، ونشاط تطبيقي، وورقة عمل قابلة للطباعة، وتحدٍّ أسري خلال الأسبوع.</p>
+ <p><b>التسليم:</b> رقمي أولاً (PDF ملون للقراءة والطباعة، وفيديوهات MP4، وبطاقات قابلة للطباعة، ونسخة للهاتف والكمبيوتر)، ثم كتاب مطبوع أو منصة تعليمية لاحقاً.</p>
+</section>
+
+<section class="ch" id="quality">
+ <h2><i>8</i>معيار الجودة قبل نشر أي وحدة</h2>
+ <p>لا تُعتمد أي وحدة إلا بعد التأكد من:</p>
+ <ol class="num">
+  <li>صحة الآيات ونقلها.</li>
+  <li>صحة المعاني بالرجوع إلى التفاسير المعتبرة.</li>
+  <li>ملاءمة اللغة للعمر.</li>
+  <li>وجود سؤال حقيقي يثير التفكير.</li>
+  <li>وجود نشاط يشارك فيه الطفل فعلياً.</li>
+  <li>وجود نتيجة معرفية قابلة للملاحظة.</li>
+  <li>عدم تقديم اجتهاد بشري باعتباره حقيقة قرآنية قطعية.</li>
+ </ol>
+</section>
+
+<section class="ch" id="order">
+ <h2><i>9</i>ترتيب الإنتاج</h2>
+ <p>لا ننتج الوحدات الاثنتي عشرة دفعة واحدة. نبدأ بالوحدة الأولى نموذجاً كاملاً، ونختبرها مع أسرة، ونحسّن القالب قبل تعميمه.</p>
+ <div class="tw"><table>
+  <thead><tr><th>الخطوة</th><th>المنتج</th></tr></thead>
+  <tbody>
+   <tr><td class="n">1</td><td>كتاب الطفل للوحدة الأولى «لماذا نحتاج إلى القرآن؟»: غلاف، قصة مصورة، صفحة اكتشاف الآية، أسئلة، نشاط، ورقة عمل، صفحة «اكتشافي هذا الأسبوع».</td></tr>
+   <tr><td class="n">2</td><td>دليل الولي للوحدة: سيناريو الجلسة، ونص الحوار، والإجابات التربوية، ومعايير نجاح الجلسة.</td></tr>
+   <tr><td class="n">3</td><td>بطاقات المفاهيم والأسئلة والتحديات.</td></tr>
+   <tr><td class="n">4</td><td>الفيديو: سيناريو وتعليق صوتي ومشاهد مناسبة للأطفال.</td></tr>
+   <tr><td class="n">5</td><td>تجميع الحقيبة الرقمية للموسم الأول.</td></tr>
+  </tbody>
+ </table></div>
+ <p class="rule">لا نريد أن نخبر الطفل بأن القرآن هو مرجعيته فقط؛ نريد أن نمنحه تجربة معرفية متكررة يكتشف من خلالها لماذا يحتاج إلى هدايته، وكيف يستفيد منها في فهم العالم والحياة.</p>
+</section>
+
+<section class="ch" id="notebook">
+ <h2><i>10</i>دفتر اللذة المعرفية</h2>
+ <p>صفحة لكل أسبوع، يملؤها الطفل بخطه بعد الجلسة. الصفحات مصممة للطباعة على ورق A4، صفحة لكل أسبوع.</p>
+ <div class="nbk" id="nbk"></div>
+</section>
+
+</div></main>
+<footer class="band"><div class="wrap">
+ <span>منهج الأبناء · اللذة المعرفية · قناة صاحب القول</span>
+ <span class="chan">youtube.com/@Sahebelkawl</span>
+</div></footer>
+<script>
+{
+ const pages=[...document.querySelectorAll('article.unit')].map(a=>({n:a.querySelector('.un').textContent,t:a.querySelector('h2').textContent,lv:a.querySelector('.tag').textContent,p:a.querySelector('.nb').childNodes[1].textContent}));
+ const box=document.getElementById('nbk');
+ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ box.innerHTML=pages.map(p=>`<div class="pg"><div class="pgh"><span class="pn">${esc(p.n)}</span><div><small>${esc(p.lv)}</small><b>${esc(p.t)}</b></div></div><div class="ln"><span>اسمي:</span><span>التاريخ:</span></div><p class="pq">${esc(p.p)}</p><div class="lines"></div><div class="draw">مكان لرسمة أو آية أحببتها</div><div class="foot">اللذة المعرفية · اكتشف العالم بعين القرآن · youtube.com/@Sahebelkawl</div></div>`).join('');
+}
+</script>
+</body>
+</html>

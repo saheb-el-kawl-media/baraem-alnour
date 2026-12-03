@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اللذة المعرفية: الوثيقة التأسيسية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Marhey:wght@500;700&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-formal: a founding charter for a family Quran-learning programme, calm and warm
+   IDEA a bound programme charter: petrol cover band, numbered chapters, verse panels like mushaf cartouches
+   PICTURE the learning cycle as one route: four verbs (أقرأ أكتشف أفهم أعيش) with the six steps hanging under them
+   COLOUR white ground, petrol #0f4c5c dominant, sea-teal #2a9d8f support, saffron #e9a23b accent for verses
+   TYPE Reem Kufi display + Noto Naskh Arabic text, Amiri Quran for verses
+   LAYOUT cover band with title then the cycle full width; chapters in one reading column with tables full width; stacks on phone */
+:root{color-scheme:light dark;--bg:light-dark(#FFF8EC,#1b1410);--ink:light-dark(#2B2118,#f3ebe0);--mut:light-dark(#6b5d52,#bfb2a4);--pet:light-dark(#0F8B8D,#0F8B8D);--tea:light-dark(#6C4AB6,#b49cf0);--saf:light-dark(#FFC93C,#FFC93C);--tint:light-dark(#ffffff,#2a201a);--line:light-dark(#eadfcd,#3d3028);--card:light-dark(#ffffff,#241b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Tajawal",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Marhey","Tajawal",sans-serif;line-height:1.25;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1040px;margin-inline:auto}
+.cover{background:linear-gradient(160deg,#0F8B8D 0%,#0b7072 55%,#6C4AB6 130%);color:#fff}
+.cover h1{font-size:clamp(40px,7vw,64px);font-weight:700}
+.cover .sub{font-family:"Marhey",sans-serif;font-size:clamp(20px,3vw,28px);color:#FFC93C;margin:6px 0 4px}
+.cover .meta{color:#cfe3e6;font-size:16px;margin:0}
+.cover .lead{max-width:62ch;font-size:18px;margin:22px 0 0;color:#f2f8f8}
+.cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px;position:relative}
+.st{background:#fff;color:#13232a;border-radius:16px;padding:16px 14px 14px;position:relative}
+.st b{display:block;font-family:"Marhey",sans-serif;font-size:clamp(26px,3.4vw,36px);color:var(--pet);line-height:1.1}
+.st small{display:block;color:#4b5f66;font-size:14px;margin:4px 0 10px}
+.st ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.st li{background:#eef5f5;border-radius:10px;padding:6px 10px;font-size:15px;line-height:1.5}
+.st li span{color:#0f4c5c;font-weight:700;margin-inline-end:6px}
+.st:not(:last-child)::after{content:"";position:absolute;inset-inline-end:-12px;top:30px;width:12px;height:3px;background:#ffd48a}
+.arc{margin-top:14px;font-size:15px;color:#cfe3e6}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .scroll{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);max-width:1140px;margin-inline:auto}
+nav.toc a{flex:none;color:var(--pet);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:999px;min-height:40px}
+:root[data-theme=dark] nav.toc a{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav.toc a{color:var(--tea)}}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--tint);outline:none}
+.part{font-size:clamp(30px,4.5vw,44px);color:var(--pet);margin-bottom:8px}
+:root[data-theme=dark] .part{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .part{color:var(--tea)}}
+.partnote{color:var(--mut);margin:0 0 8px}
+section.ch{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
+section.ch h2{font-size:clamp(23px,3vw,28px);margin-bottom:12px}
+section.ch h2 i{font-style:normal;display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#FF6B5B;color:#fff;font-size:.8em;margin-inline-end:10px;vertical-align:middle}
+p{margin:0 0 12px;max-width:70ch}
+ul.dot{margin:0 0 14px;padding-inline-start:22px}
+ul.dot li{margin-bottom:4px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:10px 0 16px}
+.card{background:var(--tint);border-radius:18px;padding:18px;border-top:6px solid #FFC93C;box-shadow:0 2px 0 var(--line)}
+.card h3{font-size:20px;color:var(--pet);margin-bottom:6px}
+:root[data-theme=dark] .card h3{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card h3{color:var(--tea)}}
+.card p{margin:0;font-size:16px}
+.ages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.age{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);display:flex;flex-direction:column}
+.age .yr{font-family:"Marhey",sans-serif;font-size:22px;color:var(--tea);white-space:nowrap}
+.age h3{font-size:19px;margin:2px 0 6px}
+.age q{display:block;font-weight:700;margin-bottom:8px;quotes:"«" "»"}
+.age ul{margin:0 0 10px;padding-inline-start:18px;font-size:15.5px;flex:1}
+.age .goal{background:var(--tint);border-radius:8px;padding:6px 10px;font-size:15px}
+.age .note{font-size:14px;color:var(--mut);margin-top:8px;line-height:1.6}
+.tw{overflow-x:auto;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{text-align:start;font-family:"Marhey",sans-serif;font-weight:500;color:var(--mut);border-bottom:2px solid var(--pet);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td.n{white-space:nowrap;color:var(--tea);font-weight:700;width:1%}
+.aya{background:var(--tint);border-inline-start:4px solid var(--saf);border-radius:10px;padding:14px 18px;margin:10px 0 14px}
+.aya .q{font-family:"Amiri Quran","Amiri",serif;font-size:22px;line-height:2.1}
+.aya .r{font-size:15px;color:var(--mut);white-space:nowrap}
+.scenes{display:grid;gap:8px;margin:10px 0}
+.sc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.sc .t{font-family:"Marhey",sans-serif;color:var(--pet);white-space:nowrap;font-size:16px}
+:root[data-theme=dark] .sc .t{color:var(--tea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sc .t{color:var(--tea)}}
+.sc h3{font-size:18px;margin-bottom:2px}
+.sc p{margin:0;font-size:16px}
+.out{background:var(--pet);color:#fff;border-radius:12px;padding:12px 16px;font-weight:700}
+.motto{font-family:"Marhey",sans-serif;font-size:clamp(21px,2.8vw,26px);line-height:1.6;color:var(--pet);border-block:2px solid var(--saf);padding:16px 0;margin:14px 0;max-width:none}
+:root[data-theme=dark] .motto{color:#FFC93C}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .motto{color:#FFC93C}}
+.rule{background:var(--tint);border-radius:12px;padding:14px 16px;font-weight:600}
+.new{display:inline-block;font-size:13px;background:var(--saf);color:#13232a;border-radius:999px;padding:0 8px;margin-inline-start:6px;vertical-align:middle;font-weight:600}
+ol.num{padding-inline-start:24px;margin:0 0 14px}
+ol.num li{margin-bottom:6px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px;margin:12px 0}
+.kpi div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.kpi b{display:block;color:var(--tea);font-family:"Marhey",sans-serif;font-size:20px}
+.scale{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.scale span{background:var(--tint);border-radius:999px;padding:2px 12px;font-size:14px}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-top:16px;background:var(--card)}
+summary{cursor:pointer;font-family:"Marhey",sans-serif;font-size:18px;min-height:32px}
+footer{background:var(--pet);color:#e6f1f2;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+.chan{background:#fff;color:#0f4c5c;border:2px solid #2a9d8f;border-radius:999px;padding:4px 14px;font-weight:700;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-width:820px){.cycle,.ages{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(2)::after{display:none}}
+@media(max-width:520px){.cycle,.ages{grid-template-columns:minmax(0,1fr)}.st::after{display:none}.sc{grid-template-columns:minmax(0,1fr)}.aya .q{font-size:20px}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 5px}}
+</style>
+</head>
+<body>
+<header class="band cover">
+ <div class="wrap">
+  <h1>اللذة المعرفية</h1>
+  <p class="sub">اكتشف العالم بعين القرآن</p>
+  <p class="meta">برنامج معرفي وتربوي للأسرة · الوثيقة التأسيسية، الإصدار الأول</p>
+  <p class="lead">نحو بناء علاقة واعية وممتعة مع القرآن لدى الأولياء والأبناء: ننتقل بالقرآن من كتاب يُقرأ ويُحفظ فقط، إلى كتاب يكتشف به الطفل العالم، ويفهم الإنسان، ويفسر الأحداث، ويزن الأفكار، ويتخذ القرارات.</p>
+  <div class="cycle" aria-label="دورة اللذة المعرفية">
+   <div class="st"><b>أقرأ</b><small>من التلقي إلى السؤال</small><ol><li><span>1</span>الدهشة</li><li><span>2</span>التساؤل</li></ol></div>
+   <div class="st"><b>أكتشف</b><small>من السؤال إلى المعنى</small><ol><li><span>3</span>الاكتشاف</li></ol></div>
+   <div class="st"><b>أفهم</b><small>من المعنى إلى الاقتناع</small><ol><li><span>4</span>الفهم</li></ol></div>
+   <div class="st"><b>أعيش</b><small>من الاقتناع إلى السلوك</small><ol><li><span>5</span>التنزيل</li><li><span>6</span>التذوق</li></ol></div>
+  </div>
+  <p class="arc">المبدأ الحاكم في أربع كلمات، وتحت كل كلمة خطوات دورة اللذة المعرفية الست التي تفصّلها.</p>
+ </div>
+</header>
+
+<nav class="toc" aria-label="أقسام الوثيقة"><div class="scroll">
+ <a href="#frame">الإطار العام</a><a href="#ages">الأعمار</a><a href="#axes">المحاور</a><a href="#episode">الحلقة</a><a href="#parents">الأولياء</a><a href="#tools">الأدوات</a><a href="#season">الموسم الأول</a><a href="#charter">الوثيقة التأسيسية</a><a href="#model">النموذج التربوي</a><a href="#principles">المبادئ</a><a href="#impact">قياس الأثر</a>
+</div></nav>
+
+<main class="band"><div class="wrap">
+
+<h2 class="part" id="frame">الجزء الأول: الإطار العام للبرنامج</h2>
+<p class="partnote">والأهم أن يكتشف الطفل بنفسه أن التفكير بالقرآن ممتع، وأن القرآن يفتح أمامه أسئلة جديدة، ويمنحه أدوات لفهم الحياة.</p>
+
+<section class="ch">
+ <h2><i>1</i>فلسفة البرنامج</h2>
+ <p>اللذة المعرفية بالقرآن: من التلقي إلى الاكتشاف، ومن الاكتشاف إلى الاقتناع، ومن الاقتناع إلى السلوك. وللبرنامج ثلاثة أهداف تربوية رئيسية:</p>
+ <div class="grid3">
+  <div class="card"><h3>الألفة</h3><p>يحب الطفل القرآن ويرتبط به دون إكراه، ودون تحويله إلى واجب ثقيل.</p></div>
+  <div class="card"><h3>الأقومية المرجعية</h3><p>يصبح القرآن مرجعه الأساسي في بناء التصورات والمفاهيم والحكم على الأفكار، لأنه يهدي ﴿لِلَّتِي هِيَ أَقْوَمُ﴾ [الإسراء: 9].</p></div>
+  <div class="card"><h3>الاستقلال المعرفي</h3><p>يتعلم أن يسأل ويبحث ويقارن ويستدل، ولا يكتفي بتلقي الإجابات.</p></div>
+ </div>
+ <p>والأولياء ليسوا مراقبين للبرنامج، بل شركاء في التجربة؛ لأن الطفل يتعلم من طريقة تفكير والديه أكثر مما يتعلم من نصائحهما.</p>
+</section>
+
+<section class="ch" id="ages">
+ <h2><i>2</i>الفئات العمرية والتدرج</h2>
+ <p>لا نقدم المحتوى نفسه لجميع الأعمار. لكل مرحلة سؤالها وهدفها:</p>
+ <div class="ages">
+  <div class="age"><span class="yr">4 إلى 6 سنوات</span><h3>الاكتشاف</h3><q>ماذا أرى في العالم؟</q><ul><li>قصص قرآنية مصورة.</li><li>ملاحظة الطبيعة والمخلوقات.</li><li>اكتشاف نعم الله.</li><li>ربط المعنى القرآني بمواقف يومية.</li><li>أنشطة حسية: لمس، رسم، تلوين، تمثيل.</li></ul><div class="goal">الهدف: الألفة والدهشة</div><p class="note">في هذه المرحلة يكفي الصغار الدهشة والقصة والنشاط الحسي. يؤجَّل الاستدلال والتمييز بين الحقيقة والرأي إلى ما بعد السابعة.</p></div>
+  <div class="age"><span class="yr">7 إلى 9 سنوات</span><h3>الفهم</h3><q>لماذا يحدث ذلك؟</q><ul><li>اكتشاف المعاني والمفاهيم.</li><li>المقارنة بين السلوك الصحيح والخاطئ.</li><li>البحث عن الحكمة من القصص.</li><li>تعلم الاستدلال بالآيات.</li></ul><div class="goal">الهدف: الفهم والربط</div></div>
+  <div class="age"><span class="yr">10 إلى 12 سنة</span><h3>بناء التصور</h3><q>كيف يساعدني القرآن على فهم الحياة؟</q><ul><li>تحليل المواقف.</li><li>اكتشاف السنن القرآنية.</li><li>التمييز بين الحقيقة والرأي.</li><li>مناقشة الأفكار والسرديات.</li></ul><div class="goal">الهدف: بناء المرجعية</div></div>
+  <div class="age"><span class="yr">13 إلى 16 سنة</span><h3>الوعي والاستقلال</h3><q>كيف أزن أفكار العالم بميزان القرآن؟</q><ul><li>تحليل الخطاب الإعلامي.</li><li>دراسة المفاهيم الحضارية.</li><li>فهم العلاقة بين العلم والقيم.</li><li>الحوار والاستدلال والنقد.</li></ul><div class="goal">الهدف: الاستقلال الفكري</div></div>
+ </div>
+</section>
+
+<section class="ch" id="axes">
+ <h2><i>3</i>محاور البرنامج المعرفية</h2>
+ <p>ثمانية محاور تشكل عالماً معرفياً متكاملاً، لكل محور سؤال يثير الفضول:</p>
+ <div class="tw"><table>
+  <thead><tr><th>المحور</th><th>السؤال الذي يثير الفضول</th></tr></thead>
+  <tbody>
+   <tr><td class="n">الله والكون</td><td>كيف نفهم عظمة الخالق؟</td></tr>
+   <tr><td class="n">الإنسان</td><td>من أنا ولماذا خُلقت؟</td></tr>
+   <tr><td class="n">العقل والمعرفة</td><td>كيف أعرف أن ما أسمعه صحيح؟</td></tr>
+   <tr><td class="n">القيم</td><td>لماذا يكون الصدق قوة؟</td></tr>
+   <tr><td class="n">الحياة</td><td>لماذا تختلف أحوال الناس؟</td></tr>
+   <tr><td class="n">السنن</td><td>لماذا تنهض الأمم وتسقط؟</td></tr>
+   <tr><td class="n">التاريخ</td><td>ماذا نتعلم من قصص القرآن؟</td></tr>
+   <tr><td class="n">المستقبل</td><td>كيف أبني حياة نافعة؟</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<section class="ch" id="episode">
+ <h2><i>4</i>كيف تكون الحلقة الواحدة؟</h2>
+ <p>مدة مقترحة: 30 إلى 40 دقيقة، بمشاركة أحد الوالدين. <b>نموذج حلقة: لماذا لا ينبغي أن أصدق كل ما أسمع؟</b></p>
+ <div class="scenes">
+  <div class="sc"><span class="t">3 دقائق</span><div><h3>المشهد الأول: إثارة الفضول</h3><p>يقول الأب: أخبرك صديقك بخبر، وقال إنه صحيح، فهل تصدقه مباشرة؟</p></div></div>
+  <div class="sc"><span class="t">5 دقائق</span><div><h3>المشهد الثاني: التحدي</h3><p>نقدم موقفاً افتراضياً فيه خبر غير مؤكد، ونسأل الطفل: كيف نتحقق؟</p></div></div>
+  <div class="sc"><span class="t">5 دقائق</span><div><h3>المشهد الثالث: الاكتشاف القرآني</h3>
+   <div class="aya"><div class="q">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ﴾</div><div class="r">الحجرات: 6</div></div></div></div>
+  <div class="sc"><span class="t">5 دقائق</span><div><h3>المشهد الرابع: اللذة المعرفية</h3><p>يكتشف الطفل أن القرآن لا يطلب منه مجرد سماع الكلام، بل يعلمه التثبت والتحقق.</p></div></div>
+  <div class="sc"><span class="t">5 دقائق</span><div><h3>المشهد الخامس: التطبيق</h3><p>يتفق الأب والطفل على قاعدة: لا أنشر خبراً قبل التحقق منه.</p></div></div>
+ </div>
+ <p class="out">المخرج: قيمة قرآنية تحولت إلى مهارة تفكير.</p>
+</section>
+
+<section class="ch" id="parents">
+ <h2><i>5</i>برنامج خاص بالأولياء: قبل تربية الأبناء</h2>
+ <p>لا يمكن بناء مرجعية قرآنية عند الطفل إذا كان الأب أو الأم يتعاملان مع القرآن باعتباره مرجعاً للمواعظ فقط. لذلك يسير مع البرنامج مسار موازٍ للأولياء:</p>
+ <div class="tw"><table>
+  <thead><tr><th>الوحدة</th><th>ما يتعلمه الولي</th></tr></thead>
+  <tbody>
+   <tr><td class="n">1</td><td>كيف أتدبر القرآن مع طفلي؟</td></tr>
+   <tr><td class="n">2</td><td>كيف أطرح أسئلة تفتح العقل؟</td></tr>
+   <tr><td class="n">3</td><td>كيف أربط الآية بالواقع دون تكلف؟</td></tr>
+   <tr><td class="n">4</td><td>كيف أتعامل مع أسئلة الطفل الصعبة؟</td></tr>
+   <tr><td class="n">5</td><td>كيف أميز بين التفسير الصحيح والتأويل المتعسف؟</td></tr>
+   <tr><td class="n">6</td><td>كيف أكون قدوة في التفكير القرآني؟</td></tr>
+  </tbody>
+ </table></div>
+ <p class="rule">قاعدة البرنامج: لا تلقّن طفلك الإجابة دائماً، بل ساعده على اكتشافها من خلال السؤال والتدبر.</p>
+</section>
+
+<section class="ch" id="tools">
+ <h2><i>6</i>أدوات تثبيت الأقومية القرآنية</h2>
+ <p>للبرنامج أدوات ملموسة ومتكررة:</p>
+ <div class="grid3">
+  <div class="card"><h3>بطاقات الاكتشاف</h3><p>آية، سؤال، مفهوم، تطبيق.</p></div>
+  <div class="card"><h3>دفتر اللذة المعرفية</h3><p>يكتب الطفل اكتشافه الأسبوعي.</p></div>
+  <div class="card"><h3>تحدي الأسرة</h3><p>سؤال أسبوعي يشارك فيه الجميع.</p></div>
+  <div class="card"><h3>شجرة المفاهيم القرآنية</h3><p>ربط الآيات بالمفاهيم والحياة.</p></div>
+ </div>
+</section>
+
+<section class="ch" id="season">
+ <h2><i>7</i>الخطة الزمنية: موسم أول من 12 أسبوعاً</h2>
+ <p>الموسم الأول موجّه إلى الأبناء من 8 إلى 12 سنة، في أربعة مستويات من ثلاث وحدات، كما في منهج الأبناء:</p>
+ <div class="tw"><table>
+  <thead><tr><th>الأسابيع</th><th>المستوى</th><th>الوحدات</th></tr></thead>
+  <tbody>
+   <tr><td class="n">1 إلى 3</td><td>أحب أن أكتشف</td><td>لماذا نحتاج إلى القرآن؟ · من أنا؟ ولماذا أنا هنا؟ · كيف أفكر وأعرف؟</td></tr>
+   <tr><td class="n">4 إلى 6</td><td>أحب أن أفهم</td><td>هل كل ما أسمعه صحيح؟ · كيف أفهم العالم من حولي؟ · لماذا نختلف؟</td></tr>
+   <tr><td class="n">7 إلى 9</td><td>أتعلم كيف أفكر</td><td>ما الفرق بين الحق والباطل؟ · لماذا العدل أساس الحياة؟ · كيف نفهم قصص القرآن؟</td></tr>
+   <tr><td class="n">10 إلى 12</td><td>أرى العالم بعين القرآن</td><td>لماذا تنهض الأمم وتسقط؟ · كيف أواجه الأفكار المغلوطة؟ · كيف أجعل القرآن مرجعيتي؟ (مع مشروع الأسرة: ماذا تغيّر في طريقة تفكيرنا؟)</td></tr>
+  </tbody>
+ </table></div>
+ <p>يُقاس أثر الموسم بأداة بسيطة في الأسبوع الأول والأسبوع الأخير (انظر <a href="#impact">قياس الأثر</a>).</p>
+</section>
+
+<section class="ch">
+ <h2><i>8</i>ما الذي يجعل البرنامج مختلفاً؟</h2>
+ <p>ليس الهدف أن يخرج الطفل حافظاً لمجموعة من الآيات فحسب، بل أن يصبح قادراً على القيام بأمور ملموسة:</p>
+ <div class="tw"><table>
+  <tbody>
+   <tr><td class="n">عندما يسمع خبراً</td><td>يتذكر مبدأ التثبت.</td></tr>
+   <tr><td class="n">عندما يرى ظلماً</td><td>يستحضر مبدأ العدل.</td></tr>
+   <tr><td class="n">عندما ينجح</td><td>يتذكر الشكر.</td></tr>
+   <tr><td class="n">عندما يختلف مع شخص</td><td>يتعلم الإنصاف.</td></tr>
+   <tr><td class="n">عندما يرى ظاهرة في الكون</td><td>يتعلم التفكر.</td></tr>
+   <tr><td class="n">عندما يواجه فكرة جديدة</td><td>يسأل عن دليلها وميزانها.</td></tr>
+  </tbody>
+ </table></div>
+ <p>هذا هو الانتقال من معرفة الآية إلى حضور القرآن في تشكيل العقل والسلوك.</p>
+</section>
+
+<section class="ch">
+ <h2><i>9</i>هوية البرنامج</h2>
+ <p><b>اللذة المعرفية</b>، وعنوانها الفرعي الثابت: <b>اكتشف العالم بعين القرآن</b>. برنامج معرفي وتربوي للأسرة.</p>
+ <p class="motto">«لا نريد طفلاً يعرف ماذا تقول الآية فقط، بل طفلاً يكتشف كيف تغيّر الآية طريقة فهمه للحياة».</p>
+</section>
+
+<section class="ch">
+ <h2><i>10</i>نقطة مهمة قبل إنتاج البرنامج</h2>
+ <p>حتى لا يتحول المشروع إلى مجرد سلسلة دروس دينية تقليدية، نعتمد مبدأً تربوياً حاكماً:</p>
+ <p class="rule">كل حلقة يجب أن تنتج اكتشافاً معرفياً واحداً، ومفهوماً قرآنياً واحداً، وتطبيقاً واقعياً واحداً.</p>
+ <p>والأفضل أن نبدأ بتصميم المرحلة الأولى من المشروع، لا بإنتاج عشرات الحلقات دفعة واحدة. الترتيب المقترح:</p>
+ <ol class="num">
+  <li>إعداد الدليل التربوي والفلسفة المرجعية.</li>
+  <li>إعداد دليل خاص بالأولياء.</li>
+  <li>تصميم منهج الأبناء حسب الأعمار.</li>
+  <li>إنتاج الموسم التجريبي الأول.</li>
+  <li>قياس أثر البرنامج على طريقة تفكير الطفل وسلوكه، لا على عدد الآيات التي حفظها فقط.</li>
+ </ol>
+ <p><b>المعيار النهائي للنجاح:</b> أن يصبح القرآن حاضراً تلقائياً في أسئلة الطفل، وطريقة تفكيره، واختياراته، دون أن يحتاج الولي إلى تذكيره به في كل موقف.</p>
+</section>
+
+<h2 class="part" id="charter" style="margin-top:56px">الجزء الثاني: الوثيقة التأسيسية</h2>
+<p class="partnote">المرحلة الأولى: إعداد الدليل التربوي والفلسفة المرجعية.</p>
+
+<section class="ch">
+ <h2><i>1</i>الرؤية الكبرى</h2>
+ <p>بناء جيل يجد في القرآن متعة الاكتشاف، ومرجعية التفكير، ومنهج فهم الإنسان والكون والحياة.</p>
+ <p>لا نريد أن يكون القرآن حاضراً في ذاكرة الطفل فقط، بل أن يكون حاضراً في عقله، وفي طريقة تفسيره للأحداث، وفي مواقفه واختياراته.</p>
+</section>
+
+<section class="ch">
+ <h2><i>2</i>الرسالة</h2>
+ <p>تمكين الأسرة من بناء علاقة معرفية حية مع القرآن، من خلال تجارب تربوية تجمع بين:</p>
+ <ul class="dot"><li>إثارة الفضول.</li><li>التدبر والاكتشاف.</li><li>بناء المفاهيم.</li><li>التفكير والاستدلال.</li><li>ربط الوحي بالواقع.</li><li>تحويل المعرفة إلى سلوك.</li></ul>
+</section>
+
+<section class="ch">
+ <h2><i>3</i>المرجعية القرآنية للبرنامج</h2>
+ <p>ينطلق البرنامج من خمس قواعد تأسيسية:</p>
+ <div class="tw"><table>
+  <thead><tr><th>القاعدة</th><th>الآية</th><th>المرجع</th></tr></thead>
+  <tbody>
+   <tr><td>القرآن كتاب هداية</td><td>﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</td><td class="n">الإسراء: 9</td></tr>
+   <tr><td>القرآن يدعو إلى التدبر</td><td>﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا﴾</td><td class="n">محمد: 24</td></tr>
+   <tr><td>القرآن يحفز على التفكر</td><td>﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ ۝ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...﴾</td><td class="n">آل عمران: 190–191</td></tr>
+   <tr><td>القرآن يؤسس للتثبت</td><td>﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا...﴾</td><td class="n">الحجرات: 6</td></tr>
+   <tr><td>القرآن يدعو إلى التعلم</td><td>﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾</td><td class="n">طه: 114</td></tr>
+  </tbody>
+ </table></div>
+ <p>هذه الآيات تمثل منطلقات تربوية، وليست بديلاً عن الرجوع إلى كتب التفسير لفهم دلالاتها وسياقاتها.</p>
+</section>
+
+<section class="ch" id="model">
+ <h2><i>4</i>النموذج التربوي الحاكم: دورة اللذة المعرفية</h2>
+ <p>الدورة ذات الخطوات الست ليست منهجاً ثانياً، بل هي تفصيل لمبدأ <b>أقرأ ← أكتشف ← أفهم ← أعيش</b>:</p>
+ <div class="tw"><table>
+  <thead><tr><th>المبدأ</th><th>الخطوة</th><th>ما يحدث فيها</th></tr></thead>
+  <tbody>
+   <tr><td class="n">أقرأ</td><td>1. الدهشة</td><td>إثارة سؤال يوقظ الفضول.</td></tr>
+   <tr><td class="n">أقرأ</td><td>2. التساؤل</td><td>تحويل الفضول إلى بحث.</td></tr>
+   <tr><td class="n">أكتشف</td><td>3. الاكتشاف</td><td>الوصول إلى المعنى القرآني.</td></tr>
+   <tr><td class="n">أفهم</td><td>4. الفهم</td><td>بناء المفهوم وربطه بغيره.</td></tr>
+   <tr><td class="n">أعيش</td><td>5. التنزيل</td><td>استخدام المعرفة في الحياة.</td></tr>
+   <tr><td class="n">أعيش</td><td>6. التذوق</td><td>الشعور بمتعة الفهم والاكتشاف.</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<section class="ch" id="principles">
+ <h2><i>5</i>المبادئ التي لا نتنازل عنها</h2>
+ <ol class="num">
+  <li>لا إكراه في صناعة حب القرآن.</li>
+  <li>لا تلقين دون فهم.</li>
+  <li>لا فصل بين الآية وسياقها.</li>
+  <li>لا فهم للآية بمعزل عن السنة وأقوال المفسرين المعتبرين. <span class="new">جديد</span></li>
+  <li>لا ربط تعسفي بين الآيات والاكتشافات العلمية.</li>
+  <li>لا تحويل كل حلقة إلى موعظة أخلاقية.</li>
+  <li>لا تقديم إجابات جاهزة قبل منح الطفل فرصة التفكير.</li>
+  <li>لا قياس النجاح بالحفظ وحده.</li>
+ </ol>
+</section>
+
+<section class="ch">
+ <h2><i>6</i>الأهداف الاستراتيجية</h2>
+ <p>نريد الوصول إلى ست نتائج لدى الطفل:</p>
+ <ol class="num"><li>أن يحب الاقتراب من القرآن.</li><li>أن يكتسب مهارة السؤال القرآني.</li><li>أن يفهم المفاهيم القرآنية الأساسية.</li><li>أن يربط بين المعرفة القرآنية والواقع.</li><li>أن يمتلك القدرة على التمييز والتقييم.</li><li>أن يستعمل الهداية القرآنية في قراراته اليومية.</li></ol>
+</section>
+
+<section class="ch">
+ <h2><i>7</i>مسؤولية الأولياء</h2>
+ <p>الولي في هذا البرنامج ليس معلماً يقدم المعلومات، بل:</p>
+ <ul class="dot"><li>محفز للفضول.</li><li>شريك في الاكتشاف.</li><li>مستمع لأسئلة الطفل.</li><li>قدوة في التدبر.</li><li>مساعد على التحقق والاستدلال.</li></ul>
+</section>
+
+<section class="ch">
+ <h2><i>8</i>الميثاق التربوي للبرنامج</h2>
+ <p>نحن لا نربي طفلاً يردد ما نقوله له، بل نربي إنساناً:</p>
+ <ul class="dot"><li>يتساءل ولا يخاف من السؤال.</li><li>يبحث ولا يكتفي بالانطباع.</li><li>يتدبر ولا يكتفي بالتلاوة.</li><li>يفهم ولا يكتفي بالحفظ.</li><li>يحتكم إلى القرآن ولا يُخضع القرآن لأهوائه.</li><li>يعمل بما يتعلمه.</li></ul>
+</section>
+
+<section class="ch" id="impact">
+ <h2><i>9</i>أداة قياس الأثر <span class="new">جديد</span></h2>
+ <p>يجيب الولي عن ثلاثة أسئلة في الأسبوع الأول من الموسم، ثم في الأسبوع الثاني عشر. الفرق بين الإجابتين هو أثر البرنامج على طريقة تفكير الطفل وسلوكه.</p>
+ <div class="kpi">
+  <div><b>السؤال</b>هل يسأل طفلك «ما الدليل؟» عندما يسمع خبراً أو فكرة؟</div>
+  <div><b>الاستحضار</b>هل يستحضر آية في موقف من حياته دون أن يذكّره أحد؟</div>
+  <div><b>المبادرة</b>هل يطبّق قيمة قرآنية بمبادرة منه؟</div>
+ </div>
+ <p>لكل سؤال أربع درجات:</p>
+ <div class="scale"><span>أبداً</span><span>نادراً</span><span>أحياناً</span><span>غالباً</span></div>
+ <p style="margin-top:12px">ويُضاف إليها مثال واحد يكتبه الولي من حياة الطفل في نهاية الموسم، ليكون شاهداً حياً على التغيير.</p>
+</section>
+
+<details>
+ <summary>ما الذي تغيّر في هذه النسخة</summary>
+ <ul class="dot">
+  <li>حُذفت عناوين الصور الإنجليزية والتركية التي دخلت عند النسخ، وعبارة «سجلات المتابعة، منصة جواز القارئ البارع».</li>
+  <li>صار المصطلح «الأقومية» في كل الوثيقة بدل «الأيقونية»، استناداً إلى الإسراء: 9.</li>
+  <li>صارت دورة اللذة المعرفية تفصيلاً صريحاً لمبدأ أقرأ ← أكتشف ← أفهم ← أعيش.</li>
+  <li>أُضيف مبدأ الرجوع إلى السنة وأقوال المفسرين المعتبرين.</li>
+  <li>أُضيف إلى مرحلة 4 إلى 6 سنوات النشاط الحسي، مع تنبيه بتأجيل الاستدلال والتمييز بين الحقيقة والرأي.</li>
+  <li>صار جدول الموسم الأول مطابقاً لمنهج الأبناء (المستويات الأربعة)، وصارت مدة الجلسة 30 إلى 40 دقيقة.</li>
+  <li>أُضيفت أداة قياس الأثر، واعتُمد «اكتشف العالم بعين القرآن» عنواناً فرعياً ثابتاً.</li>
+  <li>رُوجعت الآيات الست وأرقامها، وأُكملت آية الحجرات: 6 في نموذج الحلقة.</li>
+ </ul>
+</details>
+
+</div></main>
+<footer class="band"><div class="wrap">
+ <span>اللذة المعرفية · اكتشف العالم بعين القرآن · قناة صاحب القول</span>
+ <span class="chan">youtube.com/@Sahebelkawl</span>
+</div></footer>
+</body>
+</html>

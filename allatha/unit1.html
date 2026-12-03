@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لماذا نحتاج إلى القرآن؟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="gf" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Marhey:wght@500;700&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a children's picture book (8-12) in the Saheb El Kawl house style, bright and warm
+   IDEA a printed A4 storybook from the old medina: parchment map, blue doors, jasmine, lanterns
+   PICTURE five illustrated scenes of Adam and Salma lost with a map, each in a framed panel with a chapter badge
+   COLOUR house palette: sun #FFC93C, coral #FF6B5B, teal #0F8B8D, grape #6C4AB6, leaf #4CAF6D on cream #FFF8EC, ink #2B2118
+   TYPE Marhey headings + Tajawal body, Amiri Quran for verses
+   LAYOUT screen: pages grow with their content (never clip); print: fixed A4, one page per sheet */
+:root{color-scheme:light;--sun:#FFC93C;--coral:#FF6B5B;--teal:#0F8B8D;--grape:#6C4AB6;--leaf:#4CAF6D;--cream:#FFF8EC;--ink:#2B2118;--mut:#6b5d52}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:#DCEFE9;color:var(--ink);font-family:"Tajawal",sans-serif;overflow-x:clip;padding:16px 0 32px}
+h1,h2,h3,.disp{font-family:"Marhey","Tajawal",sans-serif;margin:0;line-height:1.25}
+.page{container-type:inline-size;width:min(calc(100% - 24px),794px);margin:0 auto 22px;box-shadow:0 8px 30px rgba(0,0,0,.16);border-radius:6px;overflow:hidden}
+.in{min-height:141.4cqw;position:relative;display:flex;flex-direction:column;background:var(--cream);overflow:hidden;padding:5cqw 5.5cqw 9cqw;gap:2.6cqw}
+.blob{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+.in>*:not(.blob):not(.burst):not(.draft):not(.foot){position:relative;z-index:1}
+.draft{position:absolute !important;top:2cqw;left:2cqw;z-index:5 !important;font-family:"Marhey",sans-serif;font-size:1.9cqw;color:#fff;background:rgba(43,33,24,.55);border-radius:1cqw;padding:.3cqw 1.4cqw}
+.foot{position:absolute !important;inset-inline:5.5cqw;bottom:2.6cqw;display:flex;align-items:center;justify-content:space-between}
+.pn{width:5.6cqw;height:5.6cqw;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:"Marhey",sans-serif;font-size:2.6cqw;background:var(--c,var(--teal))}
+.ad{direction:ltr;unicode-bidi:isolate;font-weight:700;font-size:1.9cqw;color:var(--teal);background:#fff;border:.35cqw solid var(--teal);border-radius:99px;padding:.3cqw 1.8cqw}
+/* story */
+.kick{display:flex;align-items:center;gap:2cqw}
+.badge{flex:none;width:9cqw;height:9cqw;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:"Marhey",sans-serif;font-size:4.6cqw;box-shadow:0 .6cqw 0 rgba(0,0,0,.12)}
+.kick small{display:block;font-size:2.3cqw;color:var(--c);font-weight:700}
+.kick h2{font-size:5.4cqw;color:var(--ink)}
+.art{height:53cqw;border-radius:4cqw;overflow:hidden;border:1cqw solid #fff;box-shadow:0 1cqw 3cqw rgba(0,0,0,.12);position:relative;flex:none}
+.art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2.2cqw}
+.tx{background:#fff;border-radius:3cqw;padding:3cqw 3.6cqw;display:flex;flex-direction:column;gap:1.4cqw;box-shadow:0 .5cqw 0 rgba(0,0,0,.05)}
+.tx p{margin:0;font-size:2.95cqw;line-height:1.85}
+.say{color:var(--c);font-weight:700}
+.ask{display:flex;gap:2cqw;align-items:center;background:var(--c);color:#fff;border-radius:4cqw 4cqw 4cqw 1cqw;padding:2.2cqw 3cqw;font-size:2.9cqw;font-weight:700;line-height:1.5}
+.ask i{flex:none;display:grid;place-items:center;width:6cqw;height:6cqw;border-radius:50%;background:#fff;color:var(--c);font-style:normal;font-family:"Marhey",sans-serif;font-size:3.6cqw}
+/* cover */
+.cover .in{background:linear-gradient(180deg,#FFDE7A 0%,var(--sun) 40%,#FFB13C 100%);align-items:center;text-align:center;padding-top:7cqw}
+.burst{position:absolute;top:-42cqw;left:50%;transform:translateX(-50%);width:124cqw;height:124cqw;border-radius:50%;background:repeating-conic-gradient(#FFE8A3 0deg 9deg,transparent 9deg 18deg);opacity:.6;z-index:0}
+.cover .ser{font-family:"Marhey",sans-serif;font-size:2.8cqw;background:var(--teal);color:#fff;border-radius:99px;padding:.8cqw 3cqw}
+.cover h1{font-size:9.6cqw;color:var(--ink);text-shadow:.5cqw .5cqw 0 #fff;line-height:1.15}
+.cover .tag{font-size:2.7cqw;font-weight:700;background:var(--coral);color:#fff;border-radius:99px;padding:.8cqw 3.4cqw}
+.cover .art{width:100%;height:68cqw;border-color:#fff}
+.cover .row{display:flex;align-items:center;justify-content:center;gap:3cqw;flex-wrap:wrap}
+.cover .unit{background:var(--grape);color:#fff;font-family:"Marhey",sans-serif;border-radius:3cqw;padding:1.4cqw 3cqw;font-size:2.6cqw;line-height:1.3}
+.cover .unit b{font-size:5cqw;display:block}
+.seal{width:15cqw;height:15cqw;filter:drop-shadow(0 .6cqw .8cqw rgba(0,0,0,.25))}
+.cover .meta{font-size:2.4cqw;font-weight:700;color:var(--ink)}
+/* activity pages */
+.ph{display:flex;align-items:center;gap:2.4cqw}
+.ph .ic{flex:none;width:10cqw;height:10cqw;border-radius:3cqw;background:var(--c);display:grid;place-items:center}
+.ph .ic svg{width:6.4cqw;height:6.4cqw}
+.ph h2{font-size:6cqw;color:var(--ink)}
+.ph small{display:block;font-size:2.4cqw;color:var(--c);font-weight:700}
+.lead{font-size:2.8cqw;color:var(--mut);margin:0;line-height:1.7}
+.verse{background:var(--grape);color:#fff;border-radius:4cqw;padding:4.4cqw 4cqw 3cqw;text-align:center;box-shadow:0 1cqw 0 #4f3590}
+.verse .q{font-family:"Amiri Quran","Amiri",serif;font-size:6.2cqw;line-height:2}
+.verse .r{font-size:2.4cqw;color:var(--sun);font-weight:700}
+.words{display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw}
+.word{background:#fff;border-radius:3cqw;padding:2.4cqw 2.8cqw;border-top:1.2cqw solid var(--wc)}
+.word b{display:block;font-family:"Amiri Quran","Amiri",serif;font-size:4.4cqw;color:var(--wc);line-height:1.6}
+.word p{margin:0;font-size:2.7cqw;line-height:1.75}
+.note{font-size:2.3cqw;color:var(--mut);margin:0}
+.more{display:grid;gap:1.6cqw}
+.more div{background:#fff;border-radius:3cqw;padding:2cqw 2.8cqw;font-size:2.5cqw;font-weight:700;color:var(--teal)}
+.more .q{font-family:"Amiri Quran","Amiri",serif;font-size:3.3cqw;line-height:2;color:var(--ink);font-weight:400}
+.disc{background:var(--sun);border-radius:3cqw;padding:2.6cqw 3cqw;font-size:3cqw;font-weight:700}
+.qs{display:grid;gap:1.5cqw;counter-reset:q}
+.qs div{counter-increment:q;display:grid;grid-template-columns:auto 1fr;gap:1.2cqw 2cqw;background:#fff;border-radius:3cqw;padding:2cqw 2.4cqw}
+.qs div::before{content:counter(q);grid-row:span 2;display:grid;place-items:center;width:6cqw;height:6cqw;border-radius:50%;background:var(--qc,var(--teal));color:#fff;font-family:"Marhey",sans-serif;font-size:3.2cqw}
+.qs div:nth-child(2){--qc:var(--coral)}.qs div:nth-child(3){--qc:var(--grape)}.qs div:nth-child(4){--qc:var(--leaf)}.qs div:nth-child(5){--qc:#f0a500}.qs div:nth-child(6){--qc:#c2410c}
+.qs p{margin:0;font-size:2.8cqw;font-weight:700;line-height:1.55}
+.ln{display:block;height:6.6cqw;background:repeating-linear-gradient(to bottom,transparent 0 4.35cqw,#d9cdbb 4.35cqw 4.5cqw)}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw}
+.steps div{background:#fff;border-radius:3cqw;padding:2.4cqw 2.8cqw;font-size:2.7cqw;line-height:1.7;border-inline-start:1.4cqw solid var(--sc)}
+.steps b{display:block;font-family:"Marhey",sans-serif;color:var(--sc);font-size:3.2cqw}
+.mz{height:78cqw;position:relative;background:#fff;border-radius:4cqw}
+.mz svg{position:absolute;inset:2cqw;width:calc(100% - 4cqw);height:calc(100% - 4cqw)}
+.sort{display:grid;grid-template-columns:1fr auto auto;background:#fff;border-radius:3cqw;overflow:hidden;font-size:2.85cqw}
+.sort>div{padding:2cqw 2.4cqw;border-bottom:.25cqw solid #efe5d6}
+.sort>div:nth-child(6n+4),.sort>div:nth-child(6n+5),.sort>div:nth-child(6n+6){background:#fffaf0}
+.sort .h{background:var(--coral);color:#fff;font-family:"Marhey",sans-serif;font-size:2.7cqw}
+.sort .c{display:grid;place-items:center;width:15cqw;text-align:center}
+.sort .c span{width:4.2cqw;height:4.2cqw;border:.45cqw solid var(--teal);border-radius:50%;background:#fff}
+.fill{font-size:3cqw;line-height:2.7;margin:0;background:#fff;border-radius:3cqw;padding:1.4cqw 3cqw;font-weight:700}
+.fill u{display:inline-block;width:34cqw;border-bottom:.35cqw dotted var(--mut);text-decoration:none}
+.card{border-radius:4cqw;padding:3.4cqw;display:flex;flex-direction:column;gap:2cqw;background:#fff;border:.6cqw dashed var(--cc)}
+.card h3{font-size:4.4cqw;color:var(--cc)}
+.card p{margin:0;font-size:2.8cqw;line-height:1.8}
+.card .ln{height:27cqw}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:1.4cqw}
+.week div{border-radius:2cqw;aspect-ratio:.8;display:grid;place-items:end center;padding-bottom:1cqw;font-size:2cqw;font-weight:700;color:var(--ink);background:repeating-linear-gradient(45deg,#fff 0 1.4cqw,#fff4d6 1.4cqw 2.8cqw);border:.35cqw solid var(--sun)}
+.sign{display:flex;gap:4cqw;font-size:2.6cqw;font-weight:700}
+.sign span{flex:1;border-bottom:.35cqw dotted var(--mut);padding-bottom:4cqw}
+/* back */
+.back .in{background:linear-gradient(180deg,var(--teal),#0a6466);color:#fff;justify-content:center;align-items:center;text-align:center;gap:3cqw}
+.back h2{font-size:8cqw;color:var(--sun)}
+.back .tl{font-size:3cqw;font-weight:700}
+.back .nx{background:#fff;color:var(--ink);border-radius:4cqw;padding:3.4cqw 5cqw;box-shadow:0 1cqw 0 rgba(0,0,0,.15)}
+.back .nx small{display:block;color:var(--coral);font-weight:900;font-size:2.6cqw}
+.back .nx b{display:block;font-family:"Marhey",sans-serif;font-size:5cqw;margin:1cqw 0}
+.back .nx p{margin:0;font-size:2.8cqw}
+.back .sub{font-family:"Marhey",sans-serif;font-size:3.4cqw;line-height:1.6}
+.back .ad2{direction:ltr;background:#fff;color:var(--teal);border:.6cqw solid var(--sun);border-radius:99px;padding:1.2cqw 5cqw;font-weight:900;font-size:3.4cqw}
+@media print{
+ @page{size:A4;margin:0}
+ body{background:#fff;padding:0}
+ .page{width:210mm;height:297mm;margin:0;box-shadow:none;border-radius:0;break-after:page}
+ .in{height:297mm;min-height:0}
+}
+</style>
+</head>
+<body>
+
+<section class="page cover"><div class="in">
+ <div class="burst"></div>
+ <span class="draft">مسودة</span>
+ <span class="ser">اللذة المعرفية · اكتشف العالم بعين القرآن</span>
+ <h1>لماذا نحتاج<br>إلى القرآن؟</h1>
+ <span class="tag">قصة آدم وسلمى والخريطة الغامضة</span>
+ <div class="art" id="sc-cover"></div>
+ <div class="row">
+  <div class="unit">الوحدة<b>1</b>الأسبوع 1</div>
+  <svg class="seal" viewBox="0 0 200 200" aria-label="صاحب القول"><circle cx="100" cy="100" r="96" fill="#1A1A1A"/><circle cx="100" cy="100" r="88" fill="none" stroke="#D4AF37" stroke-width="3"/><circle cx="100" cy="100" r="78" fill="none" stroke="#D4AF37" stroke-width="3"/><g fill="#D4AF37"><circle cx="100" cy="14" r="4"/><circle cx="141" cy="24" r="4"/><circle cx="172" cy="55" r="4"/><circle cx="184" cy="100" r="4"/><circle cx="172" cy="145" r="4"/><circle cx="141" cy="176" r="4"/><circle cx="100" cy="186" r="4"/><circle cx="59" cy="176" r="4"/><circle cx="28" cy="145" r="4"/><circle cx="16" cy="100" r="4"/><circle cx="28" cy="55" r="4"/><circle cx="59" cy="24" r="4"/></g><text x="100" y="93" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" letter-spacing="2" fill="#D4AF37">SAHEB</text><text x="100" y="123" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" letter-spacing="2" fill="#D4AF37">EL KAWL</text></svg>
+  <div class="meta">من 8 إلى 12 سنة<br>المستوى 1: أحب أن أكتشف</div>
+ </div>
+ <div class="foot"><span class="pn" style="--c:var(--coral)">1</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--coral)"><div class="in">
+ <div class="blob" style="width:60cqw;height:60cqw;background:#FFE3DE;top:-20cqw;right:-20cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="kick"><span class="badge">1</span><div><small>الفصل الأول</small><h2>رسالة من الجد</h2></div></div>
+ <div class="art" id="sc1"></div>
+ <div class="body">
+  <div class="tx">
+   <p>في صباح يوم جمعة، وصلت إلى آدم وأخته سلمى رسالة من جدّهما. فتحا الظرف بلهفة، فوجدا ورقة صغيرة وخريطة كبيرة.</p>
+   <p>كتب الجد: <span class="say">«تعاليا إلى بيتي في المدينة القديمة. اتبعا الخريطة، وفي آخر الطريق مفاجأة!»</span></p>
+   <p>نظر آدم إلى الخريطة: خطوط متشابكة، ورسوم صغيرة، وأسهم، ونجمة في طرفها. قال بثقة: <span class="say">«سهلة! معي الخريطة، إذن أعرف الطريق».</span></p>
+  </div>
+  <div class="ask"><i>؟</i>هل يكفي أن نملك الخريطة لنعرف الطريق؟</div>
+ </div>
+ <div class="foot"><span class="pn">2</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--teal)"><div class="in">
+ <div class="blob" style="width:60cqw;height:60cqw;background:#D7F0EE;top:-20cqw;left:-20cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="kick"><span class="badge">2</span><div><small>الفصل الثاني</small><h2>ثلاثة طرق</h2></div></div>
+ <div class="art" id="sc2"></div>
+ <div class="body">
+  <div class="tx">
+   <p>دخل الأخوان المدينة القديمة: أزقة ضيقة، وأقواس عالية، ودكاكين تفوح منها رائحة الخبز والتوابل. وعند أول مفترق توقفا. ثلاثة طرق!</p>
+   <p>قال آدم: <span class="say">«من هنا، أنا متأكد».</span> سألته سلمى: <span class="say">«كيف عرفت؟»</span> قال: <span class="say">«أحسّ بذلك».</span></p>
+   <p>مشيا طويلاً، وانعطفا مرة بعد مرة... ثم وجدا نفسيهما أمام جدار مسدود.</p>
+  </div>
+  <div class="ask"><i>؟</i>هل الإحساس وحده يكفي لنعرف الطريق الصحيح؟</div>
+ </div>
+ <div class="foot"><span class="pn">3</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--grape)"><div class="in">
+ <div class="blob" style="width:60cqw;height:60cqw;background:#E8E0F7;top:-20cqw;right:-20cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="kick"><span class="badge">3</span><div><small>الفصل الثالث</small><h2>مفتاح الخريطة</h2></div></div>
+ <div class="art" id="sc3"></div>
+ <div class="body">
+  <div class="tx">
+   <p>وقف آدم متعباً وقال: <span class="say">«عندي عينان أرى بهما، وأذنان أسمع بهما، وفي يدي خريطة... فلماذا ضعنا؟»</span></p>
+   <p>نظرت سلمى إلى الخريطة طويلاً، ثم صاحت: <span class="say">«انظر! في زاوية الخريطة مربع فيه الرسوم نفسها: النجمة بيت الجد، والقوس باب المدينة، والشجرة الساحة الكبيرة. هذا مفتاح الخريطة!»</span></p>
+   <p>لكنّ آدم سأل: <span class="say">«وأين نحن الآن على الخريطة؟»</span> سكتت سلمى. لم تكن تعرف.</p>
+  </div>
+  <div class="ask"><i>؟</i>المعلومات صارت كثيرة... فما الذي ما زال ينقصهما؟</div>
+ </div>
+ <div class="foot"><span class="pn">4</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--leaf)"><div class="in">
+ <div class="blob" style="width:60cqw;height:60cqw;background:#DDF2E2;top:-20cqw;left:-20cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="kick"><span class="badge">4</span><div><small>الفصل الرابع</small><h2>العم منصور</h2></div></div>
+ <div class="art" id="sc4"></div>
+ <div class="body">
+  <div class="tx">
+   <p>خرج من دكان الكتب القريب رجل كبير بنظارة مستديرة، وقال مبتسماً: <span class="say">«أراكما تبحثان عن شيء».</span> فحكى له آدم القصة.</p>
+   <p>أخذ العم منصور الخريطة وقال: <span class="say">«قراءة الخريطة تحتاج إلى ثلاثة أسئلة: أين أنا؟ وإلى أين أريد أن أصل؟ وما العلامة التي تدلّني على الطريق؟»</span></p>
+   <p>ثم أشار إلى النافورة: <span class="say">«نحن هنا، وبيت جدكما عند النجمة. اتبعا الأسهم الخضراء».</span> فانطلق الأخوان هذه المرة بخطى واثقة.</p>
+  </div>
+  <div class="ask"><i>؟</i>ما الأسئلة الثلاثة التي علّمها العم منصور للطفلين؟</div>
+ </div>
+ <div class="foot"><span class="pn">5</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:#e08a00"><div class="in">
+ <div class="blob" style="width:60cqw;height:60cqw;background:#FFF0C4;top:-20cqw;right:-20cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="kick"><span class="badge">5</span><div><small>الفصل الخامس</small><h2>المفاجأة</h2></div></div>
+ <div class="art" id="sc5"></div>
+ <div class="body">
+  <div class="tx">
+   <p>وصل الأخوان إلى باب أزرق تتدلّى فوقه أغصان الياسمين. فتح الجد الباب ضاحكاً: <span class="say">«وصلتما! كيف كانت الرحلة؟»</span> قال آدم: <span class="say">«كانت معنا الخريطة، لكننا ضعنا، حتى دلّنا العم منصور».</span></p>
+   <p>أخرج الجد المصحف وقال: <span class="say">«وهذه هي المفاجأة. نحن في الحياة مثلكما: عندنا عيون وعقول ومعلومات كثيرة، لكننا نحتاج إلى من يهدينا إلى أقوم طريق. ولهذا أنزل الله القرآن».</span> ثم قرأ: <span class="say">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</span></p>
+  </div>
+  <div class="ask"><i>؟</i>ما الذي يشبه الخريطة في حياتنا؟ ومن يشبه العم منصور؟</div>
+ </div>
+ <div class="foot"><span class="pn">6</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--grape)"><div class="in">
+ <div class="blob" style="width:70cqw;height:70cqw;background:#E8E0F7;bottom:-25cqw;left:-25cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="ph"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg></span><div><small>صفحة الاكتشاف</small><h2>أكتشف الآية</h2></div></div>
+ <p class="lead">اقرأ الآية مع أحد والديك ببطء، ثم اكتشف معاني كلماتها.</p>
+ <div class="verse"><div class="q">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</div><div class="r">الإسراء: 9</div></div>
+ <div class="words">
+  <div class="word" style="--wc:var(--teal)"><b>يَهْدِي</b><p>يدلّ ويرشد إلى الطريق، كما دلّ العم منصور الطفلين على بيت جدهما.</p></div>
+  <div class="word" style="--wc:var(--coral)"><b>لِلَّتِي هِيَ أَقْوَمُ</b><p>إلى الطريقة الأعدل والأصوب والأكثر استقامة. لم يقل «قويمة» فقط، بل «أقوم»: أي أفضل من كل طريق غيرها.</p></div>
+ </div>
+ <p class="note">معنى مبسّط مما ذكره المفسرون: القرآن يرشد إلى أعدل الطرق وأصوبها في الإيمان والأعمال والأخلاق.</p>
+ <div class="more">
+  <div><span class="q">﴿ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ﴾</span> البقرة: 2</div>
+  <div><span class="q">﴿وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِّكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ﴾</span> النحل: 89</div>
+ </div>
+ <div class="disc">اكتشفتُ أن: المعلومات تخبرني عن الأشياء، والهداية تدلّني على الطريق الصحيح.</div>
+ <div class="foot"><span class="pn">7</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--teal)"><div class="in">
+ <span class="draft">مسودة</span>
+ <div class="ph"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></span><div><small>أفكّر وأجيب</small><h2>أسئلة أفكّر فيها</h2></div></div>
+ <p class="lead">أجب بكلماتك. لا توجد إجابة واحدة صحيحة لكل سؤال، المهم أن تفكّر.</p>
+ <div class="qs">
+  <div><p>لماذا ضاع آدم وسلمى، مع أن الخريطة كانت معهما؟</p><span class="ln"></span></div>
+  <div><p>ما الفرق بين أن «أملك الخريطة» وأن «أعرف كيف أقرؤها»؟</p><span class="ln"></span></div>
+  <div><p>ما الأسئلة الثلاثة التي علّمها العم منصور؟</p><span class="ln"></span></div>
+  <div><p>إذا كانت لدينا عيون وآذان وعقول، فلماذا نحتاج إلى الهداية؟</p><span class="ln"></span></div>
+  <div><p>اذكر موقفاً احتجت فيه إلى من يدلّك على الصواب.</p><span class="ln"></span></div>
+  <div><p>للأكبر: لماذا قالت الآية «أقوم» ولم تقل «قويم»؟ ابحث مع والديك.</p><span class="ln"></span></div>
+ </div>
+ <div class="foot"><span class="pn">8</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--coral)"><div class="in">
+ <div class="blob" style="width:70cqw;height:70cqw;background:#FFE3DE;top:-25cqw;left:-25cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="ph"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 3h18v18H3zM3 9h6M15 3v6M9 15h12M9 9v12"/></svg></span><div><small>نشاط</small><h2>متاهة المدينة القديمة</h2></div></div>
+ <div class="steps">
+  <div style="--sc:var(--teal)"><b>الجولة الأولى</b>ابدأ من باب المدينة، وحاول أن تصل إلى بيت الجد وحدك. اطلب من أحد والديك أن يحسب الوقت.</div>
+  <div style="--sc:var(--grape)"><b>الجولة الثانية</b>استعمل لوناً آخر، ودع أحد والديك يرشدك بكلمات: يميناً، يساراً، إلى الأمام. ماذا تغيّر؟</div>
+ </div>
+ <div class="mz" id="maze"></div>
+ <div class="disc">في أي جولة وصلت أسرع؟ ولماذا؟</div>
+ <div class="foot"><span class="pn">9</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:var(--leaf)"><div class="in">
+ <span class="draft">مسودة</span>
+ <div class="ph"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><div><small>ورقة عمل</small><h2>معلومة أم هداية؟</h2></div></div>
+ <p class="lead">المعلومة تخبرنا عن شيء. والهداية تدلّنا كيف نتصرف وأيّ طريق نختار. ضع علامة في الدائرة المناسبة.</p>
+ <div class="sort">
+  <div class="h">العبارة</div><div class="h c">معلومة</div><div class="h c">تحتاج هداية</div>
+  <div>الماء يغلي عند 100 درجة.</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>كيف أختار صديقي؟</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>عاصمة الجزائر هي الجزائر العاصمة.</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>ماذا أفعل إذا ظلمني أحد؟</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>في اليوم 24 ساعة.</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>كيف أستعمل وقتي فيما ينفع؟</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>الهاتف يستطيع أن يصوّر.</div><div class="c"><span></span></div><div class="c"><span></span></div>
+  <div>هل أنشر صورة صديقي دون إذنه؟</div><div class="c"><span></span></div><div class="c"><span></span></div>
+ </div>
+ <p class="fill">المعلومة تقول لي <u></u><br>والهداية تقول لي <u></u></p>
+ <div class="foot"><span class="pn">10</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page" style="--c:#e08a00"><div class="in">
+ <div class="blob" style="width:70cqw;height:70cqw;background:#FFF0C4;bottom:-25cqw;right:-25cqw"></div>
+ <span class="draft">مسودة</span>
+ <div class="ph"><span class="ic"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></span><div><small>دفتري</small><h2>اكتشافي هذا الأسبوع</h2></div></div>
+ <div class="card" style="--cc:var(--coral)">
+  <h3>ماذا اكتشفتُ عن القرآن؟</h3>
+  <span class="ln"></span>
+  <p style="font-weight:700">القرآن مثل ................................ لأنه ................................................</p>
+ </div>
+ <div class="card" style="--cc:var(--teal)">
+  <h3>تحدي الأسرة</h3>
+  <p>اختاروا قراراً صغيراً هذا الأسبوع: كيف نقضي يوم العطلة؟ كيف نحلّ خلافاً بين الإخوة؟ ثم اسألوا معاً: <b>إلى أين يهدينا القرآن؟</b> لوّن يوماً كلما تذكّرت الهداية في قرار اتخذته.</p>
+  <div class="week"><div>السبت</div><div>الأحد</div><div>الاثنين</div><div>الثلاثاء</div><div>الأربعاء</div><div>الخميس</div><div>الجمعة</div></div>
+ </div>
+ <div class="sign"><span>اسمي:</span><span>توقيع الولي:</span></div>
+ <div class="foot"><span class="pn">11</span><span class="ad">youtube.com/@Sahebelkawl</span></div>
+</div></section>
+
+<section class="page back"><div class="in">
+ <span class="draft">مسودة</span>
+ <h2>اللذة المعرفية</h2>
+ <p class="tl">اكتشف العالم بعين القرآن</p>
+ <div class="nx"><small>في الأسبوع القادم</small><b>من أنا؟ ولماذا أنا هنا؟</b><p>ماذا سيكتشف آدم وسلمى حين يسألهما الجد: لماذا خلقنا الله؟</p></div>
+ <svg class="seal" viewBox="0 0 200 200" aria-label="صاحب القول"><circle cx="100" cy="100" r="96" fill="#1A1A1A"/><circle cx="100" cy="100" r="88" fill="none" stroke="#D4AF37" stroke-width="3"/><circle cx="100" cy="100" r="78" fill="none" stroke="#D4AF37" stroke-width="3"/><g fill="#D4AF37"><circle cx="100" cy="14" r="4"/><circle cx="141" cy="24" r="4"/><circle cx="172" cy="55" r="4"/><circle cx="184" cy="100" r="4"/><circle cx="172" cy="145" r="4"/><circle cx="141" cy="176" r="4"/><circle cx="100" cy="186" r="4"/><circle cx="59" cy="176" r="4"/><circle cx="28" cy="145" r="4"/><circle cx="16" cy="100" r="4"/><circle cx="28" cy="55" r="4"/><circle cx="59" cy="24" r="4"/></g><text x="100" y="93" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" letter-spacing="2" fill="#D4AF37">SAHEB</text><text x="100" y="123" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" letter-spacing="2" fill="#D4AF37">EL KAWL</text></svg>
+ <p class="sub">شكراً لكم<br>اشتركوا في القناة وفعّلوا الجرس لمتابعة كل جديد</p>
+ <span class="ad2">youtube.com/@Sahebelkawl</span>
+</div></section>
+
+<script>
+{
+/* ---------- drawing helpers ---------- */
+const P={pet:'#6C4AB6',tea:'#0F8B8D',saf:'#FFC93C',sand:'#f6e2bd',sand2:'#ecd3a4',door:'#2f6fb0',ink:'#2B2118',leaf:'#4CAF6D',paper:'#fff3d6'};
+const kid=o=>{
+ const {x=0,y=0,s=1,skin='#c68a5a',shirt=P.tea,pants='#27415a',girl=false,scarf=P.saf,arm='down',arm2='down',mouth='smile',flip=false}=o;
+ const sx=flip?-s:s;
+ const armP=(side,a)=>{const d=side;const sh=[-27*d,-140];let h;
+  if(a==='up')h=[-58*d,-205];else if(a==='hold')h=[-10*d,-98];else if(a==='point')h=[-70*d,-150];else if(a==='chin')h=[-6*d,-160];else h=[-38*d,-80];
+  return `<path d="M${sh[0]} ${sh[1]} Q${(sh[0]+h[0])/2-6*d} ${(sh[1]+h[1])/2} ${h[0]} ${h[1]}" stroke="${shirt}" stroke-width="17" stroke-linecap="round" fill="none"/><circle cx="${h[0]}" cy="${h[1]}" r="8.5" fill="${skin}"/>`};
+ const m=mouth==='o'?`<ellipse cx="0" cy="-176" rx="4.5" ry="5.5" fill="#7a2b22"/>`:mouth==='worry'?`<path d="M-9 -172 Q0 -180 9 -172" stroke="#5a2a20" stroke-width="3" fill="none" stroke-linecap="round"/>`:`<path d="M-11 -179 Q0 -168 11 -179" stroke="#5a2a20" stroke-width="3.2" fill="none" stroke-linecap="round"/>`;
+ const legs=girl?`<path d="M-34 -148 L34 -148 L44 -22 L-44 -22Z" fill="${shirt}"/><path d="M12 -148 L34 -148 L44 -22 L24 -22Z" fill="#000" opacity=".1"/><rect x="-17" y="-24" width="11" height="20" fill="${skin}"/><rect x="6" y="-24" width="11" height="20" fill="${skin}"/>`
+  :`<rect x="-21" y="-84" width="18" height="80" rx="6" fill="${pants}"/><rect x="3" y="-84" width="18" height="80" rx="6" fill="${pants}"/><rect x="-31" y="-150" width="62" height="74" rx="16" fill="${shirt}"/><rect x="8" y="-150" width="23" height="74" rx="10" fill="#000" opacity=".1"/>`;
+ const head=girl?`<circle cx="0" cy="-192" r="47" fill="${scarf}"/><path d="M-46 -186 Q-52 -138 -30 -132 L30 -132 Q52 -138 46 -186Z" fill="${scarf}"/><path d="M20 -230 Q46 -210 46 -186 Q52 -138 30 -132 L22 -150Z" fill="#000" opacity=".09"/><circle cx="0" cy="-188" r="33" fill="${skin}"/>`
+  :`<rect x="-8" y="-160" width="16" height="16" fill="${skin}"/><circle cx="0" cy="-195" r="40" fill="${skin}"/><path d="M-41 -198 Q-44 -246 0 -241 Q44 -246 41 -198 Q34 -224 6 -226 Q-14 -216 -41 -198Z" fill="#2b1d14"/><ellipse cx="-41" cy="-192" rx="6" ry="9" fill="${skin}"/><ellipse cx="41" cy="-192" rx="6" ry="9" fill="${skin}"/>`;
+ const face=`<circle cx="-13" cy="-193" r="4.2" fill="#1d1410"/><circle cx="13" cy="-193" r="4.2" fill="#1d1410"/><circle cx="-11.5" cy="-194.5" r="1.3" fill="#fff"/><circle cx="14.5" cy="-194.5" r="1.3" fill="#fff"/><circle cx="-22" cy="-180" r="6" fill="#e0675a" opacity=".3"/><circle cx="22" cy="-180" r="6" fill="#e0675a" opacity=".3"/>${m}`;
+ const shoes=`<ellipse cx="-13" cy="-4" rx="14" ry="6" fill="#3a2a22"/><ellipse cx="13" cy="-4" rx="14" ry="6" fill="#3a2a22"/>`;
+ return `<g transform="translate(${x} ${y}) scale(${sx} ${s})"><ellipse cx="0" cy="0" rx="46" ry="8" fill="#000" opacity=".15"/>${shoes}${legs}${armP(1,arm)}${armP(-1,arm2)}${head}${face}</g>`;
+};
+const elder=o=>{
+ const {x=0,y=0,s=1,robe='#f4f1ea',vest='#7a5233',kind='grand',arm='down',arm2='down',flip=false}=o;
+ const sx=flip?-s:s; const skin='#c99068';
+ const armP=(d,a)=>{const sh=[-32*d,-170];let h;if(a==='up')h=[-80*d,-215];else if(a==='hold')h=[-14*d,-120];else if(a==='point')h=[-92*d,-185];else h=[-44*d,-100];
+  return `<path d="M${sh[0]} ${sh[1]} Q${(sh[0]+h[0])/2} ${(sh[1]+h[1])/2+6} ${h[0]} ${h[1]}" stroke="${kind==='grand'?robe:'#e9e2d2'}" stroke-width="20" stroke-linecap="round" fill="none"/><circle cx="${h[0]}" cy="${h[1]}" r="10" fill="${skin}"/>`};
+ const body=kind==='grand'?`<path d="M-40 -182 L40 -182 L52 -12 L-52 -12Z" fill="${robe}"/><path d="M-40 -182 L-12 -182 L-18 -80 L-44 -80Z" fill="${vest}"/><path d="M40 -182 L12 -182 L18 -80 L44 -80Z" fill="${vest}"/><path d="M14 -182 L40 -182 L52 -12 L30 -12Z" fill="#000" opacity=".08"/>`
+  :`<rect x="-24" y="-90" width="20" height="82" rx="6" fill="#4b4f55"/><rect x="4" y="-90" width="20" height="82" rx="6" fill="#4b4f55"/><rect x="-38" y="-182" width="76" height="98" rx="18" fill="#e9e2d2"/><path d="M-30 -160 L30 -160 L34 -70 L-34 -70Z" fill="${P.tea}"/><path d="M10 -160 L30 -160 L34 -70 L14 -70Z" fill="#000" opacity=".1"/>`;
+ const head=kind==='grand'?`<circle cx="0" cy="-228" r="40" fill="${skin}"/><path d="M-38 -224 Q-40 -170 0 -160 Q40 -170 38 -224 Q30 -200 0 -198 Q-30 -200 -38 -224Z" fill="#f2f2f2"/><path d="M-40 -238 Q0 -284 40 -238 Z" fill="#fff"/><path d="M-40 -238 Q0 -284 40 -238" stroke="#d8d2c4" stroke-width="3" fill="none"/><circle cx="-14" cy="-230" r="4" fill="#1d1410"/><circle cx="14" cy="-230" r="4" fill="#1d1410"/><path d="M-10 -208 Q0 -202 10 -208" stroke="#8a6a55" stroke-width="3" fill="none"/>`
+  :`<circle cx="0" cy="-228" r="38" fill="${skin}"/><path d="M-38 -236 Q-36 -268 0 -266 Q36 -268 38 -236 Q24 -252 0 -254 Q-24 -252 -38 -236Z" fill="#9aa0a6"/><circle cx="-14" cy="-230" r="10" fill="none" stroke="#1d2a30" stroke-width="3"/><circle cx="14" cy="-230" r="10" fill="none" stroke="#1d2a30" stroke-width="3"/><path d="M-4 -230 L4 -230" stroke="#1d2a30" stroke-width="3"/><circle cx="-14" cy="-230" r="3" fill="#1d1410"/><circle cx="14" cy="-230" r="3" fill="#1d1410"/><path d="M-16 -210 Q0 -218 16 -210 Q0 -204 -16 -210Z" fill="#8b9096"/><path d="M-9 -201 Q0 -195 9 -201" stroke="#6a4a3a" stroke-width="3" fill="none"/>`;
+ return `<g transform="translate(${x} ${y}) scale(${sx} ${s})"><ellipse cx="0" cy="0" rx="58" ry="9" fill="#000" opacity=".15"/><ellipse cx="-15" cy="-6" rx="16" ry="7" fill="#3a2a22"/><ellipse cx="15" cy="-6" rx="16" ry="7" fill="#3a2a22"/>${body}${armP(1,arm)}${armP(-1,arm2)}${head}</g>`;
+};
+const mapPaper=(x,y,w,h,legend=false,rot=0)=>{
+ let g=`<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="6" fill="${P.paper}" stroke="#c9a96a" stroke-width="3"/>`;
+ g+=`<path d="M${-w/2+10} ${-h/6} H${w/2-10} M${-w/6} ${-h/2+8} V${h/2-8} M${-w/2+10} ${h/5} Q0 ${h/7} ${w/2-10} ${h/3}" stroke="#d2b98a" stroke-width="${w/40}" fill="none"/>`;
+ g+=`<path d="M${-w/2+20} ${h/2-20} Q${-w/6} ${h/6} ${-w/6} ${-h/6} T${w/2-30} ${-h/2+26}" stroke="#c0392b" stroke-width="${w/90+1}" stroke-dasharray="${w/40} ${w/50}" fill="none"/>`;
+ g+=`<path d="M${w/2-30} ${-h/2+16} l4 9 10 1 -8 6 3 10 -9 -5 -9 5 3 -10 -8 -6 10 -1Z" fill="${P.saf}" stroke="#a86a12"/>`;
+ if(legend)g+=`<rect x="${-w/2+8}" y="${-h/2+8}" width="${w/3}" height="${h/3}" fill="#fff" stroke="${P.tea}" stroke-width="3"/><circle cx="${-w/2+22}" cy="${-h/2+22}" r="5" fill="${P.saf}"/><rect x="${-w/2+32}" y="${-h/2+19}" width="${w/6}" height="4" fill="#9aa"/><path d="M${-w/2+16} ${-h/2+44} q6 -12 12 0" stroke="${P.pet}" stroke-width="3" fill="none"/><rect x="${-w/2+32}" y="${-h/2+38}" width="${w/7}" height="4" fill="#9aa"/>`;
+ return g+`</g>`;
+};
+const sky=(id,a,b)=>`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1000" height="620" fill="url(#${id})"/>`;
+const arch=(x,y,w,h,fill,inner)=>`<path d="M${x} ${y} V${y-h+w/2} A${w/2} ${w/2} 0 0 1 ${x+w} ${y-h+w/2} V${y}Z" fill="${fill}"/>`+(inner?`<path d="M${x+w*.18} ${y} V${y-h*.7+w*.32} A${w*.32} ${w*.32} 0 0 1 ${x+w*.82} ${y-h*.7+w*.32} V${y}Z" fill="${inner}"/>`:'');
+const lantern=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -40 V0" stroke="#5a4a3a" stroke-width="3"/><path d="M-14 0 H14 L18 26 L0 44 L-18 26Z" fill="${P.saf}"/><path d="M-8 6 H8 L10 24 L0 34 L-10 24Z" fill="#ffe7a8"/></g>`;
+const jasmine=(x,y,n,seed)=>{let s=seed,o='';const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<n;i++){const px=x+r()*260-130,py=y+r()*90;o+=`<circle cx="${px}" cy="${py}" r="${9+r()*8}" fill="${P.leaf}" opacity="${.75+r()*.25}"/>`;if(r()>.45)o+=`<circle cx="${px+4}" cy="${py-3}" r="4" fill="#fff"/>`}return o};
+const svg=(id,inner,par='xMidYMax slice')=>{document.getElementById(id).innerHTML=`<svg viewBox="0 0 1000 620" preserveAspectRatio="${par}" aria-hidden="true">${inner}</svg>`};
+const sun=(x,y)=>`<circle cx="${x}" cy="${y}" r="56" fill="#ffd48a" opacity=".55"/><circle cx="${x}" cy="${y}" r="38" fill="#ffd48a"/>`;
+const ground=c=>`<rect y="540" width="1000" height="80" fill="${c}"/>`;
+const wallTex=(x0,x1,y0,y1,seed)=>{let s=seed,o='';const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<26;i++){o+=`<rect x="${x0+r()*(x1-x0-40)}" y="${y0+r()*(y1-y0-16)}" width="${20+r()*30}" height="8" rx="4" fill="#000" opacity=".05"/>`}return o};
+
+/* cover: big map + kids */
+svg('sc-cover',sky('gc','#FFE08A','#FFB13C')+
+ `<g opacity=".14">${Array.from({length:9},(_,i)=>`<circle cx="500" cy="660" r="${120+i*70}" fill="none" stroke="#fff" stroke-width="2"/>`).join('')}</g>`+
+ mapPaper(500,300,720,420,true,-4)+
+
+ kid({x:330,y:640,s:1.25,arm:'up',mouth:'o'})+kid({x:660,y:640,s:1.2,girl:true,shirt:P.pet,arm:'hold',arm2:'up',flip:true}));
+
+/* scene 1: house door, morning, kids open map */
+svg('sc1',sky('g1','#bfe6f0','#f4fbfd')+sun(840,110)+
+ `<rect x="0" y="150" width="1000" height="400" fill="${P.sand}"/>`+wallTex(0,1000,160,540,7)+
+ arch(70,540,190,330,'#d9bf8f','#2f6fb0')+`<circle cx="230" cy="420" r="6" fill="${P.saf}"/>`+
+ `<rect x="760" y="250" width="120" height="120" rx="8" fill="#2f6fb0"/><path d="M760 310 H880 M820 250 V370" stroke="${P.sand}" stroke-width="8"/><rect x="750" y="370" width="140" height="14" fill="#d9bf8f"/>`+
+ `<path d="M780 384 q-10 40 10 60 M820 384 q10 50 -6 70 M860 384 q14 36 0 56" stroke="${P.leaf}" stroke-width="5" fill="none"/>`+
+ ground('#d8c4a0')+
+ `<g transform="translate(440 560) rotate(-8)"><rect x="-40" y="-26" width="80" height="52" fill="#fff" stroke="#c9c2b0" stroke-width="2"/><path d="M-40 -26 L0 4 L40 -26" stroke="#c9c2b0" stroke-width="2" fill="none"/></g>`+
+ mapPaper(560,360,190,130,false,6)+
+ kid({x:470,y:590,s:1.05,arm:'hold',arm2:'up',mouth:'smile'})+kid({x:660,y:590,s:1,girl:true,shirt:P.pet,arm:'hold',flip:true,mouth:'o'}));
+
+/* scene 2: crossroads with three arches */
+svg('sc2',sky('g2','#9fd3e0','#e6f5f8')+
+ `<rect x="0" y="120" width="1000" height="430" fill="${P.sand2}"/>`+wallTex(0,1000,130,540,11)+
+ arch(120,540,200,330,'#c9a86f','#5b4630')+arch(400,540,200,360,'#c9a86f','#4a3a2a')+arch(680,540,200,330,'#c9a86f','#5b4630')+
+ lantern(220,170,1.2)+lantern(780,170,1.2)+
+ `<g transform="translate(500 140)"><rect x="-90" y="-26" width="180" height="52" rx="8" fill="${P.pet}"/><text y="10" text-anchor="middle" font-size="28" fill="#fff" font-family="Reem Kufi">؟ ؟ ؟</text></g>`+
+ ground('#cdb78f')+`<path d="M500 540 L300 620 M500 540 L500 620 M500 540 L700 620" stroke="#bda57c" stroke-width="10"/>`+
+ kid({x:400,y:600,s:1.1,arm:'point',mouth:'smile',flip:true})+kid({x:600,y:600,s:1.05,girl:true,shirt:P.pet,arm:'chin',mouth:'worry'}));
+
+/* scene 3: dead end at dusk, map with legend */
+svg('sc3',sky('g3','#f2a65a','#f9dcb2')+
+ `<rect x="60" y="110" width="880" height="440" fill="#d7b98a"/>`+wallTex(60,940,120,540,23)+
+ `<rect x="60" y="110" width="880" height="24" fill="#c3a272"/>`+
+ `<path d="M60 110 L0 140 V620 H60Z M940 110 L1000 140 V620 H940Z" fill="#b8955f"/>`+
+ ground('#c7ad83')+
+ mapPaper(720,330,300,210,true,-3)+
+ `<rect x="566" y="222" width="108" height="76" fill="none" stroke="#c0392b" stroke-width="5" rx="6"/>`+
+ kid({x:330,y:600,s:1.1,mouth:'worry'})+kid({x:520,y:600,s:1.05,girl:true,shirt:P.pet,arm:'point',arm2:'hold',mouth:'o',flip:true}));
+
+/* scene 4: bookshop + fountain + Mansour */
+svg('sc4',sky('g4','#9fd3e0','#e6f5f8')+
+ `<rect x="0" y="120" width="1000" height="430" fill="${P.sand}"/>`+wallTex(0,1000,130,540,31)+
+ `<rect x="620" y="200" width="320" height="340" fill="#7a5233"/><rect x="640" y="220" width="280" height="300" fill="#4a3220"/>`+
+ Array.from({length:4},(_,r)=>Array.from({length:9},(_,c)=>`<rect x="${650+c*30}" y="${232+r*72}" width="${18+(c*7%9)}" height="${54-(c*5%14)}" fill="${[P.pet,P.saf,'#c0392b',P.tea,'#efe6d0'][(r+c)%5]}"/>`).join('')).join('')+
+ `<path d="M610 200 H950 L930 170 H630Z" fill="${P.tea}"/><text x="780" y="192" text-anchor="middle" font-size="22" fill="#fff" font-family="Reem Kufi">مكتبة</text>`+
+ ground('#d8c4a0')+
+ `<ellipse cx="230" cy="545" rx="130" ry="26" fill="#bba27a"/><rect x="110" y="480" width="240" height="64" rx="12" fill="#8fbfc4"/><rect x="110" y="480" width="240" height="18" rx="9" fill="#b7d9dc"/><rect x="216" y="400" width="28" height="84" fill="#a98f66"/><path d="M230 400 q-40 30 -60 80 M230 400 q40 30 60 80" stroke="#cfeaf0" stroke-width="6" fill="none"/>`+
+ `<path d="M300 560 L380 520 L460 560" stroke="#3a9a4a" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M450 548 l20 12 -24 6Z" fill="#3a9a4a"/>`+
+ kid({x:420,y:600,s:1,mouth:'o'})+kid({x:520,y:600,s:.96,girl:true,shirt:P.pet,mouth:'smile'})+elder({x:690,y:600,s:1.05,kind:'shop',arm:'point',flip:false}));
+
+/* scene 5: grandpa's blue door with jasmine, mushaf */
+svg('sc5',sky('g5','#bfe6f0','#f4fbfd')+
+ `<rect x="0" y="140" width="1000" height="410" fill="#f4e4c3"/>`+wallTex(0,1000,150,540,41)+
+ arch(560,540,260,380,'#e0c896','#2f6fb0')+`<path d="M612 540 V320 A78 78 0 0 1 768 320 V540" stroke="#244f86" stroke-width="6" fill="none"/>`+`<circle cx="740" cy="440" r="7" fill="${P.saf}"/>`+
+ jasmine(690,130,34,5)+lantern(500,220,1.1)+
+ ground('#e2cfab')+
+ kid({x:200,y:600,s:1,arm:'up',mouth:'smile'})+kid({x:330,y:600,s:.96,girl:true,shirt:P.pet,arm:'hold',mouth:'smile'})+
+ elder({x:490,y:600,s:1.05,kind:'grand',arm:'hold',arm2:'hold'})+
+ `<g transform="translate(490 478)"><path d="M-46 0 L0 10 L46 0 L46 -40 L0 -30 L-46 -40Z" fill="#0f6b4f"/><path d="M-40 -4 L0 6 L40 -4 L40 -36 L0 -26 L-40 -36Z" fill="#fbf6e8"/><path d="M0 6 V-26" stroke="#c9a96a" stroke-width="2"/><path d="M-32 -24 H-8 M-32 -16 H-8 M8 -24 H32 M8 -16 H32" stroke="#9aa" stroke-width="2"/></g>`);
+
+/* maze (seeded DFS) */
+{const C=10,R=12,W=1000,H=1240,m=80,cw=(W-2*m)/C,ch=(H-2*m-60)/R;let s=97;const r=()=>(s=s*16807%2147483647)/2147483647;
+ const vis=Array.from({length:R},()=>Array(C).fill(false)),wall={};const k=(a,b,c,d)=>[a,b,c,d].join(',');
+ for(let y=0;y<R;y++)for(let x=0;x<C;x++){wall[k(x,y,x+1,y)]=1;wall[k(x,y,x,y+1)]=1}
+ const st=[[0,R-1]];vis[R-1][0]=true;
+ while(st.length){const [x,y]=st[st.length-1];const n=[[1,0],[-1,0],[0,1],[0,-1]].map(([dx,dy])=>[x+dx,y+dy]).filter(([a,b])=>a>=0&&b>=0&&a<C&&b<R&&!vis[b][a]);
+  if(!n.length){st.pop();continue}const [nx,ny]=n[Math.floor(r()*n.length)];vis[ny][nx]=true;
+  const a=Math.min(x,nx),b=Math.min(y,ny);if(nx!==x)delete wall[k(a,y,a+1,y)];else delete wall[k(x,b,x,b+1)];st.push([nx,ny])}
+ let o=`<rect x="${m}" y="${m}" width="${W-2*m}" height="${R*ch}" fill="#fbf3df" rx="10"/>`;
+ const X=c=>W-m-c*cw,Y=r=>m+r*ch; /* RTL: column 0 at right */
+ for(const key in wall){const [x,y,x2,y2]=key.split(',').map(Number);if(x2===x+1&&x2<C)o+=`<line x1="${X(x+1)}" y1="${Y(y)}" x2="${X(x+1)}" y2="${Y(y+1)}"/>`;if(y2===y+1&&y2<R)o+=`<line x1="${X(x)}" y1="${Y(y+1)}" x2="${X(x+1)}" y2="${Y(y+1)}"/>`}
+ o=`<g stroke="${P.pet}" stroke-width="9" stroke-linecap="round">${o.replace(/<rect[^>]*>/,'')}<rect x="${m}" y="${m}" width="${W-2*m}" height="${R*ch}" fill="none" rx="4"/></g>`;
+ const bg=`<rect x="${m}" y="${m}" width="${W-2*m}" height="${R*ch}" fill="#fbf3df"/>`;
+ const gapIn=`<line x1="${X(0)}" y1="${Y(R-1)+6}" x2="${X(0)}" y2="${Y(R)-6}" stroke="#fbf3df" stroke-width="14"/>`;
+ const gapOut=`<line x1="${X(C)}" y1="${Y(0)+6}" x2="${X(C)}" y2="${Y(1)-6}" stroke="#fbf3df" stroke-width="14"/>`;
+ const lab=`<text x="${X(0)-90}" y="${Y(R)+46}" text-anchor="middle" font-size="34" font-family="Reem Kufi" fill="${P.pet}">باب المدينة</text><text x="${X(C)+140}" y="${Y(0)-20}" text-anchor="middle" font-size="34" font-family="Reem Kufi" fill="#a86a12">بيت الجد</text>`;
+ const star=`<path transform="translate(${X(C)+28} ${Y(0)-34}) scale(2.2)" d="M0 -12 l4 9 10 1 -8 6 3 10 -9 -5 -9 5 3 -10 -8 -6 10 -1Z" fill="${P.saf}" stroke="#a86a12"/>`;
+ document.getElementById('maze').innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" aria-label="متاهة">${bg}${o}${gapIn}${gapOut}${star}${lab}</svg>`;}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>براعم النور - مكتبة الأعداد</title>
+<meta property="og:title" content="براعم النور - جميع الأعداد">
+<meta property="og:description" content="مجلة أطفال مشرقة: في كل عدد قيمة وقصة وألعاب وصفحة تلوين. 21 عددًا حتى الآن.">
+<meta property="og:image" content="https://saheb-el-kawl-media.github.io/baraem-alnour/og_birr.png">
+<meta property="og:url" content="https://saheb-el-kawl-media.github.io/baraem-alnour/maktaba.html">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#FFC93C;--coral:#FF6B5B;--teal:#0F8B8D;--grape:#6C4AB6;--cream:#FFF8EC;--ink:#2B2118;--leaf:#4CAF6D}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Tajawal',sans-serif;color:var(--ink);line-height:1.8;
+ background:radial-gradient(circle at 12% 18%,#FFC93C33 0 90px,transparent 91px),radial-gradient(circle at 88% 40%,#FF6B5B2a 0 110px,transparent 111px),radial-gradient(circle at 20% 70%,#0F8B8D26 0 100px,transparent 101px),radial-gradient(circle at 85% 88%,#6C4AB62a 0 120px,transparent 121px),#FFF3DC;background-attachment:fixed}
+/* hero */
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding:54px 16px 120px;
+ background:repeating-conic-gradient(from 0deg at 50% 100%,#ffffff1c 0 6deg,transparent 6deg 12deg),linear-gradient(160deg,#6C4AB6 0%,#FF6B5B 55%,#FFC93C 100%)}
+.hero h1{font-family:'Baloo Bhaijaan 2','Tajawal';font-weight:800;font-size:clamp(48px,10vw,92px);margin:0;line-height:1.15;color:#fff;text-shadow:0 4px 0 #2B2118,0 8px 0 #2B211833,0 0 30px #FFC93C99}
+.hero .tag{display:inline-block;background:#fff;color:var(--coral);font-weight:900;border-radius:999px;padding:4px 22px;margin-top:10px;box-shadow:0 5px 0 #2B2118;transform:rotate(-2deg)}
+.hero p{max-width:620px;margin:20px auto 0;font-size:19px;font-weight:700;text-shadow:0 2px 6px #0004}
+.cta{display:inline-block;margin-top:22px;background:var(--sun);color:var(--ink);font-weight:900;font-size:19px;text-decoration:none;border-radius:999px;padding:10px 30px;box-shadow:0 6px 0 #2B2118;transition:transform .15s}
+.cta:hover{transform:translateY(3px);box-shadow:0 3px 0 #2B2118}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.stats div{background:#ffffff2e;backdrop-filter:blur(6px);border:2px solid #fff8;border-radius:18px;padding:6px 20px;font-weight:700}
+.stats b{color:var(--sun);font-size:26px;text-shadow:0 2px 0 #2B2118}
+.fl{position:absolute;font-size:38px;opacity:.9;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px) rotate(12deg)}}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:80px;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+/* why / for */
+.why-for{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:-40px auto 0;position:relative}
+.box{background:#fff;border-radius:26px;padding:0 0 18px;box-shadow:0 8px 0 var(--bc),0 14px 28px #0002;overflow:hidden;border:3px solid var(--bc)}
+.box h2{margin:0 0 10px;padding:12px 22px;font-size:23px;color:#fff;background:linear-gradient(120deg,var(--bc),var(--bc2))}
+.box ul{margin:0;padding:0 38px 0 22px}
+.box li{margin:6px 0}
+.box li::marker{color:var(--bc);font-size:1.2em}
+.how{margin:26px 0 0;background:linear-gradient(120deg,#FFE9A8,#FFD3C9);border-radius:26px;padding:16px 24px;border:3px dashed var(--coral);text-align:center}
+.how h2{margin:0 0 8px;font-size:22px;color:var(--coral)}
+.steps{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.steps span{background:#fff;border-radius:999px;padding:3px 18px;font-weight:800;box-shadow:0 3px 0 var(--ink)}
+h2.sec{font-family:'Baloo Bhaijaan 2','Tajawal';font-size:36px;margin:46px 0 18px;text-align:center}
+h2.sec span{background:linear-gradient(transparent 60%,var(--sun) 60%);padding:0 10px}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 20px}
+.card{position:relative;background:#fff;border:4px solid var(--c);border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;
+ box-shadow:0 7px 0 var(--c),0 12px 22px #0002;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;transform:rotate(var(--r))}
+.card:hover{transform:translateY(-8px) rotate(0);box-shadow:0 13px 0 var(--c),0 22px 30px #0003}
+.thumb{position:relative;aspect-ratio:1/1;background:#eee}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tile{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.tile span{font-size:90px;filter:drop-shadow(0 5px 8px #0005)}
+.num{position:absolute;top:10px;right:10px;background:var(--c);color:#fff;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;border:3px solid #fff;box-shadow:0 3px 0 #2B2118;font-family:'Baloo Bhaijaan 2'}
+.new{position:absolute;top:12px;left:-34px;z-index:3;background:var(--coral);color:#fff;font-weight:900;font-size:13px;padding:2px 40px;transform:rotate(-35deg);box-shadow:0 3px 0 #2B2118;border-block:2px solid #fff}
+.body{padding:12px 16px 16px;display:flex;flex-direction:column;gap:5px;flex:1;background:linear-gradient(180deg,#fff,color-mix(in srgb,var(--c) 12%,#fff))}
+.body h3{margin:0;font-size:22px;color:var(--c);filter:brightness(.8)}
+.body h3 i{font-style:normal}
+.story{margin:0;font-weight:800;font-size:14px;color:#6b5d50}
+.why{margin:2px 0 8px;font-size:14px}
+.go{margin-top:auto;align-self:stretch;text-align:center;background:var(--c);color:#fff;font-weight:900;border-radius:14px;padding:5px 16px;font-size:15px;box-shadow:0 4px 0 #2B2118}
+.go em{font-style:normal;display:inline-block;transition:transform .2s}
+.card:hover .go em{transform:translateX(-6px)}
+footer{position:relative;text-align:center;margin:70px 0 0;background:linear-gradient(160deg,#6C4AB6,#2B2118);color:var(--cream);padding:50px 16px 28px}
+footer svg{position:absolute;top:-1px;left:0;width:100%;height:50px;transform:scaleY(-1)}
+footer b{color:var(--sun)}
+.rainbow{height:10px;background:linear-gradient(90deg,#FF6B5B,#FFC93C,#4CAF6D,#0F8B8D,#6C4AB6)}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:20px 12px}.card{transform:none}.body h3{font-size:17px}.why{font-size:12.5px}.tile span{font-size:60px}.new{font-size:11px;padding:1px 34px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="fl" style="top:16%;right:7%">⭐</span><span class="fl" style="top:52%;right:16%;animation-delay:1s">🌈</span><span class="fl" style="top:20%;left:8%;animation-delay:2s">📚</span><span class="fl" style="top:58%;left:13%;animation-delay:.5s">🌱</span><span class="fl" style="top:6%;left:42%;animation-delay:3s">✨</span>
+  <h1>براعم النور</h1>
+  <span class="tag">مجلة الأطفال المشرقة ✨</span>
+  <p>في كل عدد قيمة جميلة، وقصة قصيرة، وأنشطة وألعاب، وصفحة للتلوين. اختر العدد الذي يناسب طفلك واقرأه معه.</p>
+  <a class="cta" href="birr.html">ابدأ بالعدد الأحدث 🚀</a>
+  <div class="stats"><div><b>21</b> عددًا</div><div><b>8</b> صفحات لكل عدد</div><div><b>A4</b> جاهز للطباعة</div></div>
+  <svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0 40 Q150 0 300 40 T600 40 T900 40 T1200 40 V80 H0 Z" fill="#FFF3DC"/></svg>
+</header>
+
+
+<main class="wrap">
+  <section class="why-for">
+    <div class="box" style="--bc:#0F8B8D;--bc2:#4CAF6D">
+      <h2>🌱 لماذا براعم النور؟</h2>
+      <ul>
+        <li><b>قيمة واحدة في كل عدد:</b> يتعلّمها الطفل من قصة قصيرة قريبة من يومه، لا من وعظ مباشر.</li>
+        <li><b>التفكير قبل الحكم:</b> تنتهي القصة بسؤال يدعو الطفل إلى التأمل، وفي لحظة القرار يتجادل صوتان داخل الشخصية.</li>
+        <li><b>لغة عربية فصيحة ميسّرة،</b> تُحبّب الفصحى إلى الطفل.</li>
+        <li><b>جذور إسلامية:</b> آية أو حديث صحيح يربط القيمة بأصلها.</li>
+        <li><b>تعلّم بالنشاط:</b> أسئلة وألعاب وتلوين، بعيدًا عن الشاشات حين تُطبع.</li>
+      </ul>
+    </div>
+    <div class="box" style="--bc:#6C4AB6;--bc2:#FF6B5B">
+      <h2>👨‍👩‍👧 لمن هي؟</h2>
+      <ul>
+        <li><b>الأطفال:</b> يقرؤونها بأنفسهم أو يستمعون إليها، ويلوّنون ويلعبون.</li>
+        <li><b>الآباء والأمهات:</b> يقرؤون القصة مع أولادهم ويناقشون سؤال النهاية.</li>
+        <li><b>المعلّمون والمربّون:</b> مادة جاهزة لحصة قيمة أو لركن القراءة.</li>
+        <li><b>الحلقات والمساجد:</b> تُطبع وتُوزَّع على الصغار مجانًا.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>📖 كيف نقرأ العدد؟</h2>
+    <div class="steps"><span>1️⃣ نقرأ القصة معًا</span><span>2️⃣ نجيب عن سؤال النهاية</span><span>3️⃣ نلعب وندوّن ونلوّن</span><span>4️⃣ نطبّق القيمة اليوم</span></div>
+  </section>
+
+  <h2 class="sec"><span>📚 جميع الأعداد</span></h2>
+  <section class="grid">
+<a class="card" style="--c:#6C4AB6;--r:1.2deg" href="index.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#6C4AB6,#2B2118 230%)"><span>🤝</span></div><b class="num">1</b></div><div class="body"><h3><i>🤝</i> التعاون</h3><p class="story">📖 «سرّ الحديقة السرية»</p><p class="why">ليعرف الطفل أن اليد الواحدة لا تصفّق، وأن العمل معًا أجمل وأسرع.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FFC93C;--r:-1.2deg" href="assidek.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#FFC93C,#2B2118 230%)"><span>🌟</span></div><b class="num">2</b></div><div class="body"><h3><i>🌟</i> الصدق</h3><p class="story">📖 «سرّ الإناء المكسور»</p><p class="why">ليتعلّم أن الاعتراف بالخطأ أشجع من إخفائه.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#0F8B8D;--r:1.2deg" href="ihtiram.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#0F8B8D,#2B2118 230%)"><span>🤝</span></div><b class="num">3</b></div><div class="body"><h3><i>🤝</i> الاحترام</h3><p class="story">📖 «صوت كل صديق مهم»</p><p class="why">ليُنصت للآخرين ويشعر كل من حوله بقيمته.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FF6B5B;--r:-1.2deg" href="karam.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#FF6B5B,#2B2118 230%)"><span>🎁</span></div><b class="num">4</b></div><div class="body"><h3><i>🎁</i> الكرم</h3><p class="story">📖 «نصف غدائها، فرحة كاملة»</p><p class="why">ليفهم أن العطاء يُفرح القلب مهما قلّ ما نعطيه.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#4CAF6D;--r:1.2deg" href="muthabara.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#4CAF6D,#2B2118 230%)"><span>💪</span></div><b class="num">5</b></div><div class="body"><h3><i>💪</i> المثابرة</h3><p class="story">📖 «سباق الأمل»</p><p class="why">ليواصل المحاولة ولا يستسلم عند أول عقبة.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#6C4AB6;--r:-1.2deg" href="adl.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#6C4AB6,#2B2118 230%)"><span>⚖️</span></div><b class="num">6</b></div><div class="body"><h3><i>⚖️</i> العدل</h3><p class="story">📖 «آخر من يُختار»</p><p class="why">ليُنصف الجميع ولا يترك أحدًا وحيدًا أو مهمَّشًا.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#0F8B8D;--r:1.2deg" href="sabr.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#0F8B8D,#2B2118 230%)"><span>🦋</span></div><b class="num">7</b></div><div class="body"><h3><i>🦋</i> الصبر</h3><p class="story">📖 «شرنقة ياسمين»</p><p class="why">ليدرك أن الأشياء الجميلة تحتاج وقتًا لتنضج.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FF6B5B;--r:-1.2deg" href="haya.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#FF6B5B,#2B2118 230%)"><span>🌸</span></div><b class="num">8</b></div><div class="body"><h3><i>🌸</i> الحياء</h3><p class="story">📖 «البطل الخفي»</p><p class="why">ليتعلّم أن الخُلق الحسن قوة لا ضعف.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#4CAF6D;--r:1.2deg" href="masouliya.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#4CAF6D,#2B2118 230%)"><span>🌱</span></div><b class="num">9</b></div><div class="body"><h3><i>🌱</i> المسؤولية</h3><p class="story">📖 «نبتة الصف»</p><p class="why">ليرعى ما أُوكل إليه ويتحمّل نتيجة عمله.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FFC93C;--r:-1.2deg" href="nadafa.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#FFC93C,#2B2118 230%)"><span>✨</span></div><b class="num">10</b></div><div class="body"><h3><i>✨</i> النظافة</h3><p class="story">📖 «ملعبنا الجميل»</p><p class="why">ليحافظ على نظافة مكانه ويعتني بما يشاركه مع غيره.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#6C4AB6;--r:1.2deg" href="irada.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#6C4AB6,#2B2118 230%)"><span>🔭</span></div><b class="num">11</b></div><div class="body"><h3><i>🔭</i> الإرادة</h3><p class="story">📖 «حصالة يوسف»</p><p class="why">ليُصرّ على هدفه ويعمل بصبر لتحقيق حلمه.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FF6B5B;--r:-1.2deg" href="tawasolosari.html"><div class="thumb"><div class="tile" style="background:radial-gradient(circle at 30% 25%,#fff4 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#fff3 0 14%,transparent 15%),linear-gradient(150deg,#FF6B5B,#2B2118 230%)"><span>🏡</span></div><b class="num">12</b></div><div class="body"><h3><i>🏡</i> التعاون الأسري</h3><p class="story">📖 «مفاجأة يوم السبت»</p><p class="why">ليشارك في أعمال بيته ويُدخل السرور على أسرته.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#0F8B8D;--r:1.2deg" href="aitimad.html"><div class="thumb"><img src="aitimad_cover.jpg" alt="غلاف العدد 13" loading="lazy"><b class="num">13</b></div><div class="body"><h3><i>💪</i> الاعتماد على النفس</h3><p class="story">📖 «حذاء ليلى»</p><p class="why">ليجرّب بنفسه ويثق بقدرته على الإنجاز.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FFC93C;--r:-1.2deg" href="tafaoul.html"><div class="thumb"><img src="tafaoul_cover.jpg" alt="غلاف العدد 14" loading="lazy"><b class="num">14</b></div><div class="body"><h3><i>🌈</i> التفاؤل</h3><p class="story">📖 «مطر يوم النزهة»</p><p class="why">ليرى الجانب المشرق حين لا تسير الأمور كما خطّط.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#4CAF6D;--r:1.2deg" href="iffa.html"><div class="thumb"><img src="iffa_cover.jpg" alt="غلاف العدد 15" loading="lazy"><b class="num">15</b></div><div class="body"><h3><i>💛</i> العفة</h3><p class="story">📖 «المحفظة المفقودة»</p><p class="why">ليحفظ نفسه عمّا ليس له ويردّ الحق إلى أهله.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#6C4AB6;--r:-1.2deg" href="amana.html"><div class="thumb"><img src="amana_cover.jpg" alt="غلاف العدد 16" loading="lazy"><b class="num">16</b></div><div class="body"><h3><i>🔑</i> الأمانة</h3><p class="story">📖 «مفتاح بيت الجيران»</p><p class="why">ليحفظ ما ائتُمن عليه ويكون أهلًا للثقة.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FF6B5B;--r:1.2deg" href="shajaa.html"><div class="thumb"><img src="shajaa_cover.jpg" alt="غلاف العدد 17" loading="lazy"><b class="num">17</b></div><div class="body"><h3><i>🦁</i> الشجاعة</h3><p class="story">📖 «الوقوف بجانب سامي»</p><p class="why">ليقف مع الحق ومع من يُظلم، حتى لو كان وحده.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#0F8B8D;--r:-1.2deg" href="rahma.html"><div class="thumb"><img src="rahma_cover.jpg" alt="غلاف العدد 18" loading="lazy"><b class="num">18</b></div><div class="body"><h3><i>🕊️</i> الرحمة</h3><p class="story">📖 «يد ممدودة»</p><p class="why">ليمدّ يده لمن يحتاج ويرفق بالضعيف.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#4CAF6D;--r:1.2deg" href="tawadu.html"><div class="thumb"><img src="tawadu_cover.jpg" alt="غلاف العدد 19" loading="lazy"><b class="num">19</b></div><div class="body"><h3><i>🌱</i> التواضع</h3><p class="story">📖 «فوق المنصة»</p><p class="why">ليبقى متواضعًا حتى بعد النجاح والتصفيق.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FFC93C;--r:-1.2deg" href="afw.html"><div class="thumb"><img src="afw_cover.jpg" alt="غلاف العدد 20" loading="lazy"><b class="num">20</b></div><div class="body"><h3><i>🕊️</i> العفو</h3><p class="story">📖 «دفتر الرسم»</p><p class="why">ليسامح من أخطأ في حقه ويصفو قلبه.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+<a class="card" style="--c:#FF6B5B;--r:1.2deg" href="birr.html"><span class="new">✨ الأحدث</span><div class="thumb"><img src="birr_cover.jpg" alt="غلاف العدد 21" loading="lazy"><b class="num">21</b></div><div class="body"><h3><i>🤍</i> بر الوالدين</h3><p class="story">📖 «ليلة الحرارة»</p><p class="why">ليسبق إلى خدمة أمه وأبيه، ويردّ بعض جميلهما.</p><span class="go">اقرأ العدد <em>←</em></span></div></a>
+  </section>
+</main>
+
+<footer>
+  <svg viewBox="0 0 1200 50" preserveAspectRatio="none"><path d="M0 25 Q150 -10 300 25 T600 25 T900 25 T1200 25 V50 H0 Z" fill="#FFF3DC"/></svg>
+  <p style="font-size:20px">قناة <b>صاحب القول</b> — محتوى هادف للأطفال والأسرة</p>
+  <p style="opacity:.75;font-size:14px;margin-bottom:0">تابعونا ليصلكم كل عدد جديد 🌟</p>
+</footer>
+</body>
+</html>
